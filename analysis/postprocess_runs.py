@@ -31,7 +31,7 @@ def enthalpy_from_freqs(freqs_cm, geometry):
 
 MODELS = ["aimnet2", "ani-1ccx", "ani-2x", "mace-off23-medium", "mace-off23-small", "uma-m", "uma-s", "xtb-gfn2", "egret-1", "egret-1e"]
 OUT = Path(__file__).parent / "output"; OUT.mkdir(exist_ok=True)
-B = pd.read_csv(str(Path(__file__).resolve().parent.parent / "benchmark_verified.csv"))
+B = pd.read_csv(str(Path(__file__).resolve().parent.parent / "hf298_benchmark.csv"))
 KEEP = ["E_model_kcal", "zpve", "thermal", "H298_minus_E", "n_imag", "n_floor_modes", "lowest_cm", "geometry", "dHf298_raw",
         "seconds", "converged", "fmax_final", "reopt_tries", "conf_energy_spread", "mmff_rank_of_best", "n_conf_opt", "n_conf_embedded"]
 report = []
@@ -44,16 +44,18 @@ for m in MODELS:
         zp, H, nfl = enthalpy_from_freqs(r["freqs_cm"], r["geometry"])
         old_H = r.get("H298_minus_E"); old_z = r.get("zpve"); old_d = r.get("dHf298_raw")
         r2 = dict(r); r2["zpve"] = zp; r2["H298_minus_E"] = H; r2["thermal"] = H - zp; r2["n_floor_modes"] = max(nfl, int(r.get("n_floor_modes") or 0))
-        dHf, D0, dHf0 = P.dHf_from_record(r2, r["atom_E_kcal"])
-        if old_H is not None and np.isfinite(old_H):                        # consistency check against the stored values
-            dz.append(zp - old_z); dh.append(H - old_H); dd.append(dHf - old_d)
-        row = {k: r2.get(k) for k in KEEP}; row.update(id=r["id"], supported=True, dHf298_raw=dHf, D0=D0, dHf0=dHf0,
+        dHf, TAE0, dHf0 = P.dHf_from_record(r2, r["atom_E_kcal"])                                   # protocol 1.2: zero-point energy counted once
+        dHf_old = P.dHf_from_record(r2, r["atom_E_kcal"], zpve_twice=True)[0]                       # definition of the original submission
+        if old_H is not None and np.isfinite(old_H):                        # consistency check against the stored values (records were written with the old definition)
+            dz.append(zp - old_z); dh.append(H - old_H); dd.append(dHf_old - old_d)
+        row = {k: r2.get(k) for k in KEEP}; row.update(id=r["id"], supported=True, dHf298_raw=dHf, dHf298_raw_submitted=dHf_old, TAE0=TAE0, dHf0=dHf0,
                                                        recomputed=not (old_H is not None and np.isfinite(old_H)))
         rows.append(row)
     R = pd.DataFrame(rows)
     M = B.merge(R, on="id", how="left")
     M["supported"] = M.supported.fillna(False).astype(bool)
     M["evaluate"] = M.evaluate & M.supported & M.dHf298_raw.notna()
+    M["evaluate_as_compiled"] = M.evaluate_as_compiled & M.supported & M.dHf298_raw.notna()
     # catastrophic model failure: optimiser did not converge and the final |force| is still > 0.5 eV/Å (structure blew up);
     # such molecules are counted and listed per model and excluded from the error statistics
     M["failed"] = M.supported & (~M.converged.fillna(True).astype(bool)) & (M.fmax_final.fillna(0) > 0.5)
