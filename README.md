@@ -2,77 +2,81 @@
 
 Data, protocol, raw results and analysis for
 
-> A. A. Khairbek, R. Thomas, et al. *Pretrained machine-learning potentials as thermochemistry engines: a physically complete,
-> leakage-audited benchmark of gas-phase enthalpies of formation*, submitted to *J. Phys. Chem. A* (2026).
+> A. A. Khairbek, A. Y. A. Alzahrani, M. Alkafafy, S. F. Mahmoud, R. Thomas. *Pretrained Machine-Learning Potentials as Thermochemistry
+> Engines: A Provenance-Graded Benchmark of Gas-Phase Enthalpies of Formation*, J. Phys. Chem. A (revised manuscript jp-2026-07673y).
 
-Verified gas-phase ΔfH°(298.15 K) of 1 570 closed-shell H/C/N/O/F molecules, a physically complete thermochemistry protocol for
-pretrained machine-learning potentials, the raw per-molecule records of ten model runs, and the scripts that regenerate every table and
-figure of the paper. The tables and figures themselves are **not** stored here; `analysis/run_all.sh` rebuilds them in about a minute.
+Gas-phase ΔfH°(298.15 K) of 1567 closed-shell H/C/N/O/F molecules with the provenance of every reference value, a rigid-rotor
+harmonic-oscillator (RRHO) protocol for pretrained machine-learning potentials, the raw per-molecule records of nine potentials and GFN2-xTB,
+ωB97M-V/def2-TZVPD calculations for 521 molecules, and the scripts that regenerate every table and figure of the paper.
+**Release 1.2** (benchmark version 1.2, protocol version 1.2). See `CHANGELOG.md` for what changed since release 1.0, including the
+correction of a double counting of the zero-point energy.
 
 ## Layout
 
 ```
-benchmark_verified.csv          the benchmark (1 589 rows, 1 570 evaluated; one row per molecule, see benchmark_README.md)
-benchmark_README.md             column definitions, tiers, exclusions, version history
-run_thermo_protocol.py          the protocol: conformers -> model optimisation -> frequencies -> RRHO -> atomisation route
-benchmark_pipeline_kaggle.ipynb one-notebook-per-model runner (Kaggle GPU, time budget, checkpoint/resume) that embeds the protocol
-raw_results/<model>.jsonl       raw per-molecule records of the ten runs (energies, ZPVE, thermal terms, frequencies, geometry, timing)
-analysis/                       post-processing, evaluation, figures (run_all.sh)
-build/                          scripts and inputs that built benchmark_verified.csv (not needed to reproduce the paper)
-docs/                           manual verification of the forty largest contradicted reference values
+hf298_benchmark.csv        the benchmark: 1589 molecules, 1567 evaluated; one row per molecule (columns: benchmark_README.md)
+folds.csv                  fixed assignment of the molecules to the ten cross-validation folds
+run_thermo_protocol.py     the protocol: conformers -> optimisation with the potential -> harmonic frequencies -> RRHO -> atomisation route
+raw_results/<method>.jsonl raw records of the ten methods (energies, zero-point energy, thermal terms, wavenumbers, geometry, timing)
+raw_results/dft_wb97mv_def2tzvpd/   single points (521 molecules + atoms), optimisations and frequencies (116 molecules), settings
+dft/                       notebook and script used for the density functional calculations (GPU4PySCF / PySCF)
+analysis/                  evaluation, tables, figures (run_all.sh); output is written to analysis/output/
+build/                     construction of the benchmark from the Bains et al. spreadsheet and the ATcT page; reference_curation.csv
+docs/                      primary sources read for the forty largest contradictions; software versions (SOFTWARE_VERSIONS.md)
+legacy/                    files of release 1.0 kept for the record (see CHANGELOG.md)
 ```
 
 ## Reproduce the paper
 
 ```bash
-pip install -r requirements.txt        # numpy, pandas, matplotlib, rdkit, ase (CPU only)
-bash analysis/run_all.sh
+pip install -r requirements.txt        # numpy, pandas, matplotlib, pillow, rdkit, ase (CPU only)
+bash analysis/run_all.sh               # a few minutes; no GPU and no network access needed
 ```
 
-`run_all.sh` runs, in order,
+| script | what it does |
+|---|---|
+| `postprocess_runs.py` | enthalpies of formation of every raw record with protocol 1.2 (50 cm⁻¹ floor, imaginary modes by absolute value, RRHO [H(298.15 K) − H(0 K)], atomisation route) |
+| `families.py` | functional-group families used for the family-level bootstrap |
+| `evaluate_models.py` | five atom equivalents by 10-fold cross-validation; u95 = 2 RMSD, MAD, MSD, P95 with bootstrap intervals; paired comparisons; subsets; raw route |
+| `analysis_reference.py` | ATcT minus compilation (element offsets and residuals), variants of the atom-equivalent fit, shared and potential-specific error by tier |
+| `analysis_protocol.py` | RRHO variants, enthalpy increments against ATcT, conformer terms, bond-separation route, drift with size |
+| `analysis_training.py` | training-set membership (QM9, SPICE input molecules), stratified and relative to GFN2-xTB |
+| `analysis_extra.py` | values contradicted by all model lineages, flow of entries, averages of potentials, consistency of the vibrational terms |
+| `analysis_dft.py` | ωB97M-V/def2-TZVPD against UMA-m and against ATcT; full protocol with the functional |
+| `make_tables.py`, `make_figures.py`, `make_toc.py` | Tables 1–6 and S-tables (`output/tables/`), Figures 1–7 and the TOC graphic (`output/figures/`) |
 
-| script | what it does | writes |
-|---|---|---|
-| `postprocess_runs.py` | uniform thermochemistry from the raw records: 50 cm⁻¹ floor, imaginary-mode handling, RRHO H(298)−H(0), atomisation enthalpy with ATcT atomic values | `analysis/output/<model>_merged.csv` |
-| `evaluate_models.py` | five element-wise atom equivalents by 10-fold cross-validation (identical folds for every model, seed 2026) and leave-one-out; bootstrap 95 % CIs; paired model comparisons; error correlations; 37 subsets (tiers, size, chemistry, leakage, charge class) | `analysis/output/eval/summary_long.csv`, `headline.csv`, `paired_comparisons.csv`, `errors_cv_wide.csv`, `<model>_evaluated.csv`, … |
-| `analysis_extra.py` | correlations by tier, family-consensus list of contradicted reference values, ensembles, matched leakage tests, ZPVE-consistency and energy/vibration hybrid checks | `leakage_tests.csv`, `family_consensus_suspect_references.csv`, `zpve_consistency.csv`, `hybrid_energy_vibration_check.csv`, … |
-| `make_tables.py` | Tables 1–3 of the paper | `table1_headline.csv`, `table2_subsets_*.csv`, `table3_error_by_reference_provenance.csv` |
-| `make_figures.py` | Figures 1–5 (PNG + PDF, 300 dpi) | `analysis/output/figures/` |
+Every number in the paper is written by `make_tables.py` or printed into `analysis/output/logs/`. The file names in `output/tables/`
+carry the working numbers of the script; the numbers of the Supporting Information follow the order of citation in the paper.
 
-Every number in the paper comes from these outputs; the run is deterministic (fixed seeds), and differences between machines are at the
-10⁻¹⁴ kcal/mol level (floating-point summation order).
-
-## Run the protocol on a model
+## Run the protocol for another potential
 
 ```bash
-python run_thermo_protocol.py --model mace-off23-medium --input benchmark_verified.csv --out results/
+python run_thermo_protocol.py --model uma-s --input hf298_benchmark.csv --out results/      # needs a GPU; UMA needs a Hugging Face token
 ```
 
-Models: `uma-s`, `uma-m` (fairchem, OMol task; gated — `huggingface-cli login` first), `mace-off23-small`, `mace-off23-medium`,
-`aimnet2`, `egret-1`, `egret-1e` (Rowan TorchScript models, auto-downloaded), `ani-2x`, `ani-1ccx` (HCNO only), `xtb-gfn2`.
-Per-model installs are in the notebook's INSTALL cell. Each molecule is written to `results/<model>.jsonl` as soon as it finishes, so
-an interrupted run resumes where it stopped. The ten runs here took 2–31 GPU-hours each (Table 1 of the paper, column GPU-h).
+Models: `uma-s`, `uma-m`, `aimnet2`, `mace-off23-small`, `mace-off23-medium`, `egret-1`, `egret-1e`, `ani-1ccx`, `ani-2x`, `xtb-gfn2`, or
+`mace:<path or URL>` for any MACE checkpoint. From protocol version 1.2 on, the script writes `<model>_environment.json` (versions of all
+packages, device, settings, random seeds) next to the results. The runs of the paper (1 to 18 October 2026, Kaggle, NVIDIA Tesla T4) installed the
+packages without fixed versions and did not print them; the versions were reconstructed from the dates of the runs and the release history
+of PyPI (`docs/SOFTWARE_VERSIONS.md`; Table S5 of the paper). The checkpoints are identified in Table S4 of the paper.
 
-Protocol in one line: RDKit ETKDGv3 conformers (10 + 4·n_rot, ≤ 50) → MMFF94 → the five lowest re-optimised with the model
-(ASE LBFGS, fmax 0.01 eV/Å) → finite-difference Hessian (δ = 0.01 Å) → up to two re-optimisations along imaginary modes → RRHO with a
-50 cm⁻¹ floor → atomisation route with ATcT atomic ΔfH°(0 K) and elemental H(298)−H(0) → five atom equivalents fitted by cross-validation.
+Protocol in one line: RDKit ETKDGv3 conformers (10 + 4 per rotatable bond, at most 50; seed 42) → MMFF94 → the five lowest optimised with
+the potential (ASE L-BFGS, 0.01 eV/Å) → finite-difference Hessian (0.01 Å) → up to two re-optimisations after an imaginary mode → RRHO
+with a 50 cm⁻¹ floor → TAE0 = Σ n E(atom) − E(M) − ZPVE; ΔfH°(0 K) = Σ n ΔfH°(atom, 0 K) − TAE0;
+ΔfH°(298.15 K) = ΔfH°(0 K) + [H(298.15 K) − H(0 K)](M) − Σ n [H(298.15 K) − H(0 K)](element). Atom equivalents are fitted afterwards, by
+cross-validation, in `analysis/evaluate_models.py`.
 
-## Rebuild the benchmark (optional)
+## Reference data
 
-Needs `Measured_Enthalpy_V2.7.xlsx` from the Bains et al. compilation (Zenodo [10.5281/zenodo.4661783](https://doi.org/10.5281/zenodo.4661783)):
-
-```bash
-cd build
-python build_benchmark.py Measured_Enthalpy_V2.7.xlsx audit_index/ stage1.csv          # HCNOF, closed-shell, neutral; median consensus; tiers; stereo; leakage flags
-python apply_atct_and_classes.py stage1.csv atct_v1222_gas_HCNOF_subset.psv atct_matches.csv ../benchmark_verified.csv   # ATcT override, charge classes, exclusions
-```
-
-`audit_index/` holds the InChIKey-skeleton indices of QM9 and SPICE v1 (`build_audit_index.py` shows how they were made from the
-original files). `audit_names_opsin.py` (needs Java and the OPSIN jar) and `tautomer_check.py` are the structure audits reported in
-the paper; `atct_v1222_gas_HCNOF_subset.psv` is the ATcT 1.222 subset read on 1 Oct 2026.
+`hf298_benchmark.csv` records, for every molecule, the row, name and SMILES of the Bains et al. spreadsheet, every compiled value with its
+column, the ATcT species assigned by structure (TN 1.228; ATcT ID, state label, value, 95 % uncertainty), the value used and its kind, the
+provenance tier (A+ = ATcT, A, B, C, X) and, for the entries examined individually, the action taken with its evidence and source.
+`build/build_v12.py` rebuilds the file from `build/structures_v1.csv`, the spreadsheet of Bains et al. (Zenodo, 10.5281/zenodo.4661783; not
+redistributed here), `build/atct_tn1228_*.csv` (parsed from the ATcT page of 26 July 2026) and `build/reference_curation.csv`.
 
 ## Citation and licence
 
-Please cite the paper and the archived release of this repository (DOI in `CITATION.cff` once minted). Code is released under the MIT
-licence; `benchmark_verified.csv` is derived from the Bains et al. (2022) compilation and is distributed under CC BY-SA 4.0 (see `LICENSE`).
-ATcT values are from the Active Thermochemical Tables, version 1.222 (B. Ruscic and D. H. Bross, [atct.anl.gov](https://atct.anl.gov)).
+Please cite the paper and the archived release of this repository (DOI in `CITATION.cff`). Code: MIT licence. `hf298_benchmark.csv`
+contains values of the compilation of Bains et al. (2022), which is distributed under a Creative Commons Attribution-ShareAlike licence, and
+is released under CC BY-SA 4.0. ATcT values: B. Ruscic and D. H. Bross, Active Thermochemical Tables (ATcT) values based on ver. 1.228 of
+the Thermochemical Network, Argonne National Laboratory (2026), ATcT.anl.gov.

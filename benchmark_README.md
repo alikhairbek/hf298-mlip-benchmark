@@ -1,67 +1,35 @@
-# benchmark_verified.csv — verified experimental gas-phase ΔHf°(298.15 K) test set (HCNOF)
+# hf298_benchmark.csv (benchmark version 1.2)
 
-Built by `build_benchmark.py` from the Bains, Petkowski, Zhan & Seager (2022) compilation
-(*Data* **7**, 33; Zenodo 10.5281/zenodo.4661783, file `Measured_Enthalpy_V2.7.xlsx`, CC BY-SA 4.0),
-which lists, per molecule, the values reported by up to 24 sources (Pedley, Cox & Pilcher, NIST WebBook, ATcT, JANAF,
-Stewart, Winget, Jorgensen, Sandler, Cioslowski, Yaws, additional literature).
+One row per molecule of the compilation of Bains et al. (2022) that is closed-shell, neutral, in the gas phase and contains only H, C, N, O and F (1589 rows; 1567 with `evaluate = True`).
 
-## Processing (all rules are in the script header)
+Tiers: **A+** value of the ATcT Thermochemical Network 1.228, assigned by structure; **A** at least two compiled values within 1 kcal/mol; **B** one compiled value, or values within 2 kcal/mol; **C** values spread over more than 2 kcal/mol; **X** discordant values without a majority (not evaluated).
+The spread columns measure the concordance of tabulations; they are not uncertainties.
 
-1. HCNOF molecules only; RDKit-parsable; net-neutral; closed-shell; duplicates merged by full InChIKey (sources pooled).
-2. **Consensus value = median of all source values.** The compilation's own "ATcT" column disagrees with every other source
-   by 4–8 kcal/mol for ≈15 molecules (formic acid, acetic acid, carbonyl fluoride, …); the median is immune to a single wrong column.
-3. **Robust spread:** with ≥ 3 sources, sources deviating > 2 kcal/mol from the median are set aside (`outlier_sources`);
-   `unc_kcal` = half of the robust spread (NaN for single-source entries).
-4. **Tiers:** A = ≥ 2 agreeing sources, robust spread ≤ 1 kcal/mol · B = single source or robust spread ≤ 2 · C = > 2 (kept, flagged) ·
-   X = discordant (> 12 kcal/mol, no majority) → `evaluate = False`. Also excluded (`exclude_reason`): the elemental reference states and
-   multi-fragment SMILES (the compilation's "pyridinium dicyanomethylide" is written as a disconnected ion pair, C8H7N3, whereas the
-   real ylide is C8H5N3; every model fails on it, which is a data error, not a model error), and — v1.1 — nine structure–value mismatches
-   found by an OPSIN name→structure audit and tautomer/isomer checks (formimidic acid carrying formamide's value, a non-aromatic 4-pyridone
-   SMILES, "1,2,3-benzoxadiazole" carrying benzofurazan's value, a wrong dimethylglyoxime SMILES, 7H-adenine, propyl-acetate SMILES with
-   isopropyl acetate's value, cumene hydroperoxide with –OOH on the ring, an ambiguous tetramethyldiazetidine, a probable cis/trans mix-up);
-   see docs/reference_verification_top40.md.
-5. **Stereochemistry:** where the SMILES leaves stereo elements unspecified, all stereoisomers are enumerated, embedded and MMFF94-optimised;
-   if ≥ 2 distinct embeddable diastereomers exist, the lowest-energy one is assigned (`smiles`) and `stereo_assumed = True`
-   (`smiles_original` keeps the source string). Sensitivity analyses should be run with and without these molecules.
-6. **Strata:** `stratum` = small (≤ 9 heavy atoms, QM9-size) / large (≥ 10) for the size-extrapolation test.
-7. **ATcT verification (v1.222, the current release, read from atct.anl.gov on 1 Oct 2026):** every gas-phase HCNOF ATcT species whose
-   Hill formula occurs in the set (301 closed-shell entries; `atct_v1222_gas_HCNOF_subset.psv`) was matched to the benchmark by formula
-   and name (unique-formula matches vetted by hand; isomer ambiguities left unmatched). For the 180 matched molecules the **ATcT value and
-   uncertainty replace the compilation consensus** (`value_source = "ATcT v1.222"`, `tier = A+`); the compilation value is kept in
-   `dHf_compilation_kcal` and the difference in `dev_vs_ATcT_kcal`. Finding: the compilation consensus deviates from ATcT by > 1 kcal/mol
-   for 37 of 177 evaluated molecules (21 %) and by > 2 kcal/mol for 22 (12 %) — e.g. carbonyl fluoride (−7.7), ethyl hydroperoxide
-   (−9.1), cyanic fluoride (+6.5), nitrosyl fluoride (+5.3), acrolein (−4.5), isocyanic acid (+4.1). ATcT covers 172 small and only
-   5 large (≥ 10 heavy atoms) molecules, so the large stratum rests on Pedley / Cox–Pilcher / NIST / Roux et al. values.
-8. **Training-set audit:** `in_qm9`, `in_spice_v1_inputs` = InChIKey-skeleton (connectivity) match against the QM9 (133 885 molecules) and
-   SPICE v1 input (29 401 molecules) indices built by `build_audit_index.py`. Add further indices (ANI-1x/2x, OMol25, Egret-1) as CSVs
-   with a `skeleton` column and re-run the builder.
-
-## Columns
-
-| column | meaning |
+| columns | content |
 |---|---|
-| id | B0001… (sorted by heavy-atom count, then name) |
-| name, smiles, smiles_original, inchikey | identity; `smiles` carries the assigned stereochemistry |
-| dHf_exp_kcal, dHf_exp_kJ | experimental ΔHf°(298 K, gas): ATcT v1.222 where matched, otherwise the compilation median |
-| value_source | "ATcT v1.222" or "compilation median" |
-| atct_name, atct_dHf_kcal, atct_unc_kcal, match, dev_vs_ATcT_kcal | ATcT match details (match = unique-formula / name / name-manual) |
-| dHf_compilation_kcal, unc_compilation_kcal | the compilation consensus before the ATcT override |
-| unc_kcal | half robust inter-source spread (uncertainty proxy) |
-| n_sources, sources, n_sources_agreeing, outlier_sources | provenance |
-| spread_kcal, spread_robust_kcal | full and robust inter-source spread |
-| has_ATcT, ATcT_minus_median_kcal | whether the compilation's ATcT column exists and how far it sits from the consensus |
-| tier | A+ (ATcT-verified) / A / B / C / X (see above) |
-| bains_filter_flag | the compilation's own FILTER flag (spread > 50 kJ/mol) |
-| n_diastereomers, stereo_assumed | stereo resolution |
-| n_heavy, stratum, n_rot, n_arom_rings, n_rings, n_H … n_F | descriptors and atom counts |
-| in_qm9, in_spice_v1_inputs | training-set overlap flags |
-| evaluate, exclude_reason | True for the evaluation set; why a row is excluded (discordant sources / reference state / multi-fragment SMILES / structure–value mismatch / ambiguous structure) |
+| `id`, `name`, `formula` | identifier used in all files (B0001 ... B1589), name and molecular formula |
+| `smiles`, `smiles_original`, `inchikey` | structure evaluated (with assigned stereochemistry where the compilation gives none), structure as compiled, standard InChIKey |
+| `phase`, `charge`, `multiplicity` | gas, 0 and 1 for every entry |
+| `dHf_ref_kcal`, `dHf_ref_kJ`, `unc_ref_kcal` | reference value used in this work and its 95% uncertainty where the source gives one (ATcT, replaced values) |
+| `tier` | provenance tier: A+ (ATcT), A, B, C, X |
+| `reference_kind`, `reference_basis` | kind of the reference value (ATcT TN 1.228; replaced, with citation; compilation median) and the values on which it rests |
+| `evaluate`, `exclude_reason`, `evaluate_as_compiled` | whether the entry is in the evaluation set, the reason if it is not, and whether it is in the set used for the as-compiled comparison |
+| `bains_row`, `bains_name`, `bains_smiles` | row, name and SMILES string of the entry in the spreadsheet of Bains et al. (sheet Measured Enthalpy, version 2.7) |
+| `bains_values_kJ`, `value_columns`, `sources` | every compiled value with the column from which it was read, and the sources to which the columns belong |
+| `n_values`, `n_sources`, `n_values_concordant`, `outlier_columns` | number of compiled values and of distinct sources, number of values within 2 kcal mol⁻¹ of the median, and the columns set aside |
+| `dHf_compilation_kcal`, `dHf_compilation_kJ` | median of the concordant compiled values |
+| `spread_kcal`, `spread_robust_kcal`, `unc_proxy_kcal` | full range of all compiled values and of the concordant ones; a measure of concordance, not an uncertainty |
+| `tier_compilation`, `source_kind_single`, `compilation_ATcT_kJ` | tier that the compiled values alone would give, kind of source of a single value, and the value in the ATcT column of the compilation |
+| `atct_species`, `atct_formula`, `atct_state`, `atct_id`, `atct_species_number`, `atct_smiles`, `atct_version` | species of the ATcT Thermochemical Network 1.228 assigned by structure: name, formula, state label, ATcT identifier, running number, SMILES string as published by ATcT, network version |
+| `atct_dHf298_kJ`, `atct_unc_kJ`, `atct_dHf0_kJ`, `atct_dHf298_kcal`, `atct_unc_kcal` | ATcT enthalpy of formation at 298.15 K with its 95% uncertainty, and at 0 K |
+| `atct_assignment`, `compilation_minus_ATcT_kcal` | how the ATcT species was assigned (identical standard and fixed-hydrogen InChIKey, or by hand) and the difference between the compiled and the ATcT value |
+| `curation_action`, `curation_category`, `curation_basis`, `curation_source` | for the entries examined individually: action (replace, exclude, keep), category of evidence (i, ii, iii, confirmed, structure), its basis and the source |
+| `n_diastereomers`, `stereo_assumed` | number of diastereomers enumerated and whether the configuration was assigned by MMFF94 energy |
+| `n_heavy`, `n_rot`, `n_rings`, `n_arom_rings`, `n_H`, `n_C`, `n_N`, `n_O`, `n_F`, `stratum`, `charge_class` | numbers of non-hydrogen atoms, rotatable bonds, rings, aromatic rings and atoms of each element; size stratum; class of formal charges |
+| `in_qm9`, `in_spice_v1_inputs` | identity of the connectivity layer of the InChIKey with a molecule of QM9 or with a molecule from which SPICE 1 was generated |
+| `has_model_runs`, `bains_filter_flag` | whether the potentials were run for the entry; flag of the compilation for values that its authors regard as doubtful |
+| `dHf_exp_kcal`, `dHf_exp_kJ`, `unc_kcal`, `value_source` | copies of the reference columns under the names used by the protocol script |
 
-## Recommended reporting
+Values are in kcal/mol unless the column name ends in `_kJ` (kJ/mol). 1 kcal = 4.184 kJ.
 
-* Headline metrics on the full evaluation set v1.1 (1 570 molecules: 1 096 small, 474 large); robustness on tiers A+/A only (610 molecules)
-  and on `stereo_assumed == False` only.
-* Size extrapolation: atom equivalents fitted on the small stratum, tested on the large stratum.
-* Leakage: metrics stratified by `in_<training set>` for each model.
-* Independent spot verification of the ≥ 10-heavy-atom stratum and of every outlier against the current ATcT release / Roux et al. 2008
-  (PAHs) / Pedley 1994 before submission.
+Entries not evaluated (22): four elemental reference states, one multi-fragment entry, four tier-X entries, one entry without runs of the potentials, eight entries whose structure and value do not correspond or whose structure is ambiguous, and four entries whose compiled value is shown to be wrong by independent or documentary evidence and for which no measured value exists (`exclude_reason`, `curation_*`).

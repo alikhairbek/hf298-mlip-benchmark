@@ -2,7 +2,9 @@
 numpy>=1.26
 pandas>=2.2
 matplotlib>=3.8
+pillow>=10
 rdkit>=2024.03
 ase>=3.23
-# running the protocol (GPU recommended): see protocol/benchmark_pipeline_kaggle.ipynb for the per-model installs
-# mace-torch (MACE-OFF23, Egret-1), torchani (ANI-1ccx, ANI-2x), aimnet (AIMNet2), fairchem-core + huggingface_hub (UMA), tblite (GFN2-xTB)
+# running the protocol (GPU recommended): torch and one of
+#   fairchem-core + huggingface_hub (UMA), mace-torch (MACE-OFF23, Egret-1), torchani (ANI-1ccx, ANI-2x), aimnet (AIMNet2), tblite (GFN2-xTB)
+# density functional calculations (dft/): pyscf, gpu4pyscf

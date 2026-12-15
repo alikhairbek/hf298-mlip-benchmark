@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-run_thermo_protocol.py — physically complete ΔHf°(298 K) protocol for pretrained ML potentials (production version).
+run_thermo_protocol.py — rigid-rotor harmonic-oscillator ΔfH°(298.15 K) protocol for pretrained ML potentials (production version).
 
 Usage (Kaggle / Colab GPU, or CLI):
-    python run_thermo_protocol.py --model mace-off23-medium --input benchmark_verified.csv --out results/
-    python run_thermo_protocol.py --model ani-2x          --input benchmark_verified.csv --out results/
-    python run_thermo_protocol.py --model aimnet2         --input benchmark_verified.csv --out results/
-    python run_thermo_protocol.py --model uma-s           --input benchmark_verified.csv --out results/   (needs `huggingface-cli login`)
+    python run_thermo_protocol.py --model mace-off23-medium --input hf298_benchmark.csv --out results/
+    python run_thermo_protocol.py --model ani-2x          --input hf298_benchmark.csv --out results/
+    python run_thermo_protocol.py --model aimnet2         --input hf298_benchmark.csv --out results/
+    python run_thermo_protocol.py --model uma-s           --input hf298_benchmark.csv --out results/   (needs `huggingface-cli login`)
     python run_thermo_protocol.py --model mace:/path/or/url/to/model.model --input ...             (any MACE checkpoint, e.g. MACE-OFF24)
-    python run_thermo_protocol.py --model egret-1e        --input benchmark_verified.csv --out results/   (Egret-1 / -1e / -1t / -1s / -1m, auto-downloaded)
-    python run_thermo_protocol.py --model xtb-gfn2        --input benchmark_verified.csv --out results/   (CPU only, no GPU needed)
+    python run_thermo_protocol.py --model egret-1e        --input hf298_benchmark.csv --out results/   (Egret-1 / -1e / -1t / -1s / -1m, auto-downloaded)
+    python run_thermo_protocol.py --model xtb-gfn2        --input hf298_benchmark.csv --out results/   (CPU only, no GPU needed)
 
 Input CSV columns (required): id, smiles, dHf_exp_kcal   (optional: name, unc_kcal, source, stratum)
 Output: <out>/<model>.jsonl (one JSON record per molecule, appended; restart-safe), <out>/<model>_summary.csv
@@ -20,8 +20,10 @@ Per molecule:
   2. Optimise every kept conformer with the model (ASE LBFGS, fmax 0.01 eV/Å); keep the lowest-energy minimum
   3. Harmonic frequencies by central finite differences of model forces (δ = 0.01 Å); imaginary mode → perturb & re-optimise (≤2×)
   4. RRHO ideal-gas thermochemistry at 298.15 K / 1 bar (ZPVE, H298 − H0)
-  5. Atomisation route: D0 = Σ n_i E_model(atom_i) − E_model(M) − ZPVE;
-     ΔfH°(0 K) = Σ n_i ΔfH°(atom_i, 0 K) − D0;  ΔfH°(298) = ΔfH°(0 K) + [H298−H0](M) − Σ n_i [H298−H0](element_i, std. state)
+  5. Atomisation route: TAE0 = Σ n_i E_model(atom_i) − E_model(M) − ZPVE;
+     ΔfH°(0 K) = Σ n_i ΔfH°(atom_i, 0 K) − TAE0;
+     ΔfH°(298.15 K) = ΔfH°(0 K) + [H(298.15 K) − H(0 K)](M) − Σ n_i [H(298.15 K) − H(0 K)](element_i, reference state)
+     (version 1.2: the molecular increment excludes the zero-point energy; versions 1.0/1.1 counted it twice, see dHf_from_record)
   The record stores everything needed to re-derive ΔHf° with any atomic reference scheme (E_model, ZPVE, thermal, counts).
   Element-wise atom-equivalent corrections are fitted afterwards (cross-validated) by thermo_analysis.py — never here.
 """
@@ -168,14 +170,43 @@ def thermo(calc, atoms, symmetrynumber=1):
                 lowest_cm=float(vib_e.min()*8065.54) if len(vib_e) else None, geometry=geometry,
                 freqs_cm=[round(float(x)*8065.54, 1) for x in vib_e])
 
-def dHf_from_record(rec, Eat):
+def dHf_from_record(rec, Eat, zpve_twice=False):
+    """Atomisation route.  Returns (dfH(298.15 K), TAE0, dfH(0 K)) in kcal/mol.
+
+        TAE0          = sum_A n_A E(A) - E(M) - ZPVE(M)                       total atomisation energy at 0 K
+        dfH(0 K)      = sum_A n_A dfH(A, 0 K) - TAE0
+        dfH(298.15 K) = dfH(0 K) + [H(298.15 K) - H(0 K)](M) - sum_A n_A [H(298.15 K) - H(0 K)](A, reference state)
+
+    rec["H298_minus_E"] is H(298.15 K) - E and CONTAINS the zero-point energy; the molecular enthalpy increment is therefore
+    H298_minus_E - zpve.  Version 1.0/1.1 of this script (the version of the original submission) added H298_minus_E itself, which
+    counted the zero-point energy twice; the element-additive part of that term was absorbed by the atom equivalents fitted afterwards,
+    its non-additive part was not.  zpve_twice=True reproduces the old numbers (kept only to document the effect of the correction)."""
     c = rec["counts"]; els = [e for e in ELEMENTS if c.get(e, 0)]
     Esum = sum(c[e]*Eat[e] for e in els)
-    D0 = Esum - rec["E_model_kcal"] - rec["zpve"]
-    dHf0 = sum(c[e]*DHF0_ATOM[e] for e in els) - D0
-    return dHf0 + rec["H298_minus_E"] - sum(c[e]*H298_ELEM[e] for e in els), D0, dHf0
+    TAE0 = Esum - rec["E_model_kcal"] - rec["zpve"]
+    dHf0 = sum(c[e]*DHF0_ATOM[e] for e in els) - TAE0
+    increment = rec["H298_minus_E"] - (0.0 if zpve_twice else rec["zpve"])
+    return dHf0 + increment - sum(c[e]*H298_ELEM[e] for e in els), TAE0, dHf0
 
 # ------------------------------------------------------------------ main loop
+def record_environment(path, model, device, k, fmax):
+    """Write the versions of the interpreter and of every package the protocol uses, the device, the settings and the random seeds
+    next to the results (protocol version 1.2; the runs of the original submission did not record package versions)."""
+    import platform, importlib.metadata as md
+    vers = {"python": platform.python_version()}
+    for pkg in ["torch", "fairchem-core", "mace-torch", "torchani", "aimnet", "tblite", "ase", "rdkit", "numpy", "pandas", "e3nn", "huggingface_hub"]:
+        try: vers[pkg] = md.version(pkg)
+        except Exception: vers[pkg] = None
+    gpu = None
+    try:
+        import torch
+        if torch.cuda.is_available(): gpu = torch.cuda.get_device_name(0)
+    except Exception: pass
+    info = dict(protocol_version="1.2", model=model, device=device, gpu=gpu, versions=vers,
+                settings=dict(conformers_optimised=k, fmax_eV_per_A=fmax, fd_displacement_A=0.01, floor_cm=50.0, etkdg_seed=42, reoptimisation_seeds=[1, 2], reoptimisation_sigma_A=0.05))
+    with open(path, "w") as f: json.dump(info, f, indent=1)
+    print(f"[{model}] environment written to {path}: {vers}", flush=True)
+
 def run(model, inp, out_dir, k=5, fmax=0.01, device=None, limit=None, time_budget_h=None, checkpoint_every=50, checkpoint_zip=None):
     """time_budget_h: stop cleanly after this many hours (resume later from the JSONL/zip); checkpoint_zip: path of a zip rewritten every `checkpoint_every` molecules."""
     import torch
@@ -191,6 +222,7 @@ def run(model, inp, out_dir, k=5, fmax=0.01, device=None, limit=None, time_budge
     if limit: df = df.head(limit)
     calc = make_calc(model, device)
     Eat = atom_energies(calc, ELEMENTS)
+    record_environment(out/f"{fj.stem}_environment.json", model, device, k, fmax)
     print(f"[{model}] device={device} | atom energies (kcal/mol): { {k: (round(v,1) if v else None) for k,v in Eat.items()} }", flush=True)
     t_all = time.time(); n_ok = 0; n_since_ckpt = 0; stopped_early = False
     def checkpoint():
@@ -230,7 +262,7 @@ def run(model, inp, out_dir, k=5, fmax=0.01, device=None, limit=None, time_budge
                            conf_energy_spread=float(max(conf_E) - min(conf_E)), mmff_rank_of_best=int(np.argmin(conf_E)),
                            reopt_tries=tries, positions=np.round(a.get_positions(), 5).tolist(), symbols=a.get_chemical_symbols(), **th)
                 rec["atom_E_kcal"] = {e: Eat[e] for e in counts}
-                rec["dHf298_raw"], rec["D0"], rec["dHf0"] = dHf_from_record(rec, Eat)
+                rec["dHf298_raw"], rec["TAE0"], rec["dHf0"] = dHf_from_record(rec, Eat); rec["protocol_version"] = "1.2"
                 rec["error_raw"] = rec["dHf298_raw"] - rec["exp"]; rec["seconds"] = time.time() - t0; n_ok += 1
                 print(f"[{model}] {str(rec['id']):>6s} {str(rec['name'])[:18]:18s} nheavy={rec['n_heavy']:2d} exp={rec['exp']:8.2f} raw={rec['dHf298_raw']:9.2f} imag={th['n_imag']} conv={conv} ({rec['seconds']:.0f}s)", flush=True)
             except Exception as e:
