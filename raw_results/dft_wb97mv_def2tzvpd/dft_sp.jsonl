@@ -1,0 +1,518 @@
+{"e_tot_ha": -0.4941193450215397, "converged": true, "nao": 9, "n_atoms": 1, "scf": "density fitting", "seconds": 23.6, "id": "atom_H", "name": "H atom", "tier": "atom", "spin": 1}
+{"e_tot_ha": -37.84643707889272, "converged": true, "nao": 37, "n_atoms": 1, "scf": "density fitting", "seconds": 2.3, "id": "atom_C", "name": "C atom", "tier": "atom", "spin": 2}
+{"e_tot_ha": -54.59266668715976, "converged": true, "nao": 37, "n_atoms": 1, "scf": "density fitting", "seconds": 1.2, "id": "atom_N", "name": "N atom", "tier": "atom", "spin": 3}
+{"e_tot_ha": -75.07807543743378, "converged": true, "nao": 40, "n_atoms": 1, "scf": "density fitting", "seconds": 1.4, "id": "atom_O", "name": "O atom", "tier": "atom", "spin": 2}
+{"e_tot_ha": -99.74649141197304, "converged": true, "nao": 40, "n_atoms": 1, "scf": "density fitting", "seconds": 1.3, "id": "atom_F", "name": "F atom", "tier": "atom", "spin": 1}
+{"e_tot_ha": -100.46203213210214, "converged": true, "nao": 49, "n_atoms": 2, "scf": "density fitting", "seconds": 1.8, "id": "B0003", "name": "hydrogen fluoride", "tier": "A+"}
+{"e_tot_ha": -113.3390552955836, "converged": true, "nao": 77, "n_atoms": 2, "scf": "density fitting", "seconds": 1.7, "id": "B0007", "name": "Carbon monoxide", "tier": "A+"}
+{"e_tot_ha": -76.43350777503328, "converged": true, "nao": 58, "n_atoms": 3, "scf": "density fitting", "seconds": 2.5, "id": "B0005", "name": "water", "tier": "A+"}
+{"e_tot_ha": -93.43267852201389, "converged": true, "nao": 83, "n_atoms": 3, "scf": "density fitting", "seconds": 2.5, "id": "B0020", "name": "hydrogen cyanide", "tier": "A+"}
+{"e_tot_ha": -175.56983094482192, "converged": true, "nao": 89, "n_atoms": 3, "scf": "density fitting", "seconds": 2.6, "id": "B0022", "name": "hypofluorous acid", "tier": "A+"}
+{"e_tot_ha": -229.76349245616277, "converged": true, "nao": 117, "n_atoms": 3, "scf": "density fitting", "seconds": 3.0, "id": "B0034", "name": "Nitrous fluoride", "tier": "A+"}
+{"e_tot_ha": -184.69679423282108, "converged": true, "nao": 114, "n_atoms": 3, "scf": "density fitting", "seconds": 2.7, "id": "B0035", "name": "Nitrous oxide", "tier": "A+"}
+{"e_tot_ha": -188.6243365932615, "converged": true, "nao": 117, "n_atoms": 3, "scf": "density fitting", "seconds": 2.6, "id": "B0041", "name": "carbon dioxide", "tier": "A+"}
+{"e_tot_ha": -192.67417141267268, "converged": true, "nao": 114, "n_atoms": 3, "scf": "density fitting", "seconds": 2.8, "id": "B0042", "name": "cyanic fluoride", "tier": "A+"}
+{"e_tot_ha": -274.72179428324284, "converged": true, "nao": 120, "n_atoms": 3, "scf": "density fitting", "seconds": 2.8, "id": "B0059", "name": "hypofluorous anhydride", "tier": "A+"}
+{"e_tot_ha": -225.45542345269567, "converged": true, "nao": 120, "n_atoms": 3, "scf": "density fitting", "seconds": 2.8, "id": "B0065", "name": "ozone", "tier": "A+"}
+{"e_tot_ha": -56.55019146661272, "converged": true, "nao": 64, "n_atoms": 4, "scf": "density fitting", "seconds": 3.0, "id": "B0002", "name": "ammonia", "tier": "A+"}
+{"e_tot_ha": -77.324545286387, "converged": true, "nao": 92, "n_atoms": 4, "scf": "density fitting", "seconds": 3.3, "id": "B0015", "name": "ethyne", "tier": "A+"}
+{"e_tot_ha": -114.50874487251721, "converged": true, "nao": 95, "n_atoms": 4, "scf": "density fitting", "seconds": 3.4, "id": "B0018", "name": "formaldehyde", "tier": "A+"}
+{"e_tot_ha": -151.57100206760475, "converged": true, "nao": 98, "n_atoms": 4, "scf": "density fitting", "seconds": 3.4, "id": "B0021", "name": "hydrogen peroxide", "tier": "A+"}
+{"e_tot_ha": -168.66573580328821, "converged": true, "nao": 123, "n_atoms": 4, "scf": "density fitting", "seconds": 4.0, "id": "B0026", "name": "Cyanic acid", "tier": "A+"}
+{"e_tot_ha": -205.74331318936402, "converged": true, "nao": 126, "n_atoms": 4, "scf": "density fitting", "seconds": 4.0, "id": "B0033", "name": "Nitrous acid", "tier": "A+"}
+{"e_tot_ha": -176.56785621561008, "converged": true, "nao": 123, "n_atoms": 4, "scf": "density fitting", "seconds": 3.5, "id": "B0052", "name": "fluoroethyne", "tier": "A+"}
+{"e_tot_ha": -213.80866161607537, "converged": true, "nao": 126, "n_atoms": 4, "scf": "density fitting", "seconds": 3.8, "id": "B0056", "name": "formyl fluoride", "tier": "A+"}
+{"e_tot_ha": -164.80627167483314, "converged": true, "nao": 120, "n_atoms": 4, "scf": "density fitting", "seconds": 3.9, "id": "B0057", "name": "hydrogen azide", "tier": "A+"}
+{"e_tot_ha": -168.70819612222087, "converged": true, "nao": 123, "n_atoms": 4, "scf": "density fitting", "seconds": 4.1, "id": "B0060", "name": "isocyanic acid", "tier": "A+"}
+{"e_tot_ha": -309.0866655236916, "converged": true, "nao": 154, "n_atoms": 4, "scf": "density fitting", "seconds": 4.4, "id": "B0075", "name": "1,2-difluorodiazene", "tier": "A+"}
+{"e_tot_ha": -275.8022733867929, "converged": true, "nao": 154, "n_atoms": 4, "scf": "density fitting", "seconds": 3.6, "id": "B0077", "name": "1,2-difluoroethyne", "tier": "A+"}
+{"e_tot_ha": -185.67969240212295, "converged": true, "nao": 148, "n_atoms": 4, "scf": "density fitting", "seconds": 3.8, "id": "B0085", "name": "Ethane dinitrile", "tier": "A+"}
+{"e_tot_ha": -185.64492265305606, "converged": true, "nao": 148, "n_atoms": 4, "scf": "density fitting", "seconds": 4.3, "id": "B0087", "name": "Isocyanogen", "tier": "A+"}
+{"e_tot_ha": -354.16803765218395, "converged": true, "nao": 157, "n_atoms": 4, "scf": "density fitting", "seconds": 4.4, "id": "B0091", "name": "Nitrogen trifluoride", "tier": "A+"}
+{"e_tot_ha": -313.08912100996287, "converged": true, "nao": 157, "n_atoms": 4, "scf": "density fitting", "seconds": 4.4, "id": "B0109", "name": "carbonic difluoride", "tier": "A+"}
+{"e_tot_ha": -349.8908467093348, "converged": true, "nao": 160, "n_atoms": 4, "scf": "density fitting", "seconds": 4.8, "id": "B0117", "name": "hypofluorous peroxyanhydride", "tier": "A+"}
+{"e_tot_ha": -40.49105466606183, "converged": true, "nao": 73, "n_atoms": 5, "scf": "density fitting", "seconds": 3.9, "id": "B0004", "name": "methane", "tier": "A+"}
+{"e_tot_ha": -131.72785466208535, "converged": true, "nao": 104, "n_atoms": 5, "scf": "density fitting", "seconds": 5.2, "id": "B0008", "name": "Hydroxylamine", "tier": "A+"}
+{"e_tot_ha": -94.62321529547526, "converged": true, "nao": 101, "n_atoms": 5, "scf": "density fitting", "seconds": 4.8, "id": "B0009", "name": "Methanimine", "tier": "A+"}
+{"e_tot_ha": -139.7479830951757, "converged": true, "nao": 104, "n_atoms": 5, "scf": "density fitting", "seconds": 4.7, "id": "B0017", "name": "fluoromethane", "tier": "A+"}
+{"e_tot_ha": -148.79910611251083, "converged": true, "nao": 129, "n_atoms": 5, "scf": "density fitting", "seconds": 5.2, "id": "B0025", "name": "Cyanamide", "tier": "A+"}
+{"e_tot_ha": -148.74593688749556, "converged": true, "nao": 129, "n_atoms": 5, "scf": "density fitting", "seconds": 5.2, "id": "B0028", "name": "Diazomethane", "tier": "A+"}
+{"e_tot_ha": -189.64276367889306, "converged": true, "nao": 135, "n_atoms": 5, "scf": "density fitting", "seconds": 6.2, "id": "B0029", "name": "Dioxirane", "tier": "A+"}
+{"e_tot_ha": -152.55462751752063, "converged": true, "nao": 132, "n_atoms": 5, "scf": "density fitting", "seconds": 6.0, "id": "B0030", "name": "Ethynol", "tier": "A+"}
+{"e_tot_ha": -152.48597213701032, "converged": true, "nao": 132, "n_atoms": 5, "scf": "density fitting", "seconds": 5.3, "id": "B0036", "name": "Oxirene", "tier": "A+"}
+{"e_tot_ha": -239.02448017817662, "converged": true, "nao": 135, "n_atoms": 5, "scf": "density fitting", "seconds": 5.5, "id": "B0045", "name": "difluoromethane", "tier": "A+"}
+{"e_tot_ha": -152.61193659236696, "converged": true, "nao": 132, "n_atoms": 5, "scf": "density fitting", "seconds": 5.5, "id": "B0049", "name": "ethenone", "tier": "A+"}
+{"e_tot_ha": -189.79006690981268, "converged": true, "nao": 135, "n_atoms": 5, "scf": "density fitting", "seconds": 6.6, "id": "B0054", "name": "formic acid", "tier": "A+"}
+{"e_tot_ha": -280.9438749339291, "converged": true, "nao": 166, "n_atoms": 5, "scf": "density fitting", "seconds": 7.1, "id": "B0090", "name": "Nitric acid", "tier": "A+"}
+{"e_tot_ha": -338.31171877651485, "converged": true, "nao": 166, "n_atoms": 5, "scf": "density fitting", "seconds": 5.7, "id": "B0116", "name": "fluoroform", "tier": "A+"}
+{"e_tot_ha": -169.58456072271377, "converged": true, "nao": 157, "n_atoms": 5, "scf": "density fitting", "seconds": 5.6, "id": "B0133", "name": "propiolonitrile", "tier": "A+"}
+{"e_tot_ha": -335.0477208993386, "converged": true, "nao": 194, "n_atoms": 5, "scf": "density fitting", "seconds": 7.8, "id": "B0184", "name": "Dinitrogen trioxide", "tier": "A+"}
+{"e_tot_ha": -437.5952500709741, "converged": true, "nao": 197, "n_atoms": 5, "scf": "density fitting", "seconds": 6.1, "id": "B0249", "name": "perfluoromethane", "tier": "A+"}
+{"e_tot_ha": -264.7587840684835, "converged": true, "nao": 191, "n_atoms": 5, "scf": "density fitting", "seconds": 6.1, "id": "B0250", "name": "propa-1,2-diene-1,3-dione", "tier": "A+"}
+{"e_tot_ha": -78.56647580085112, "converged": true, "nao": 110, "n_atoms": 6, "scf": "density fitting", "seconds": 5.4, "id": "B0014", "name": "ethene", "tier": "A+"}
+{"e_tot_ha": -111.86513099581165, "converged": true, "nao": 110, "n_atoms": 6, "scf": "density fitting", "seconds": 5.9, "id": "B0019", "name": "hydrazine", "tier": "A+"}
+{"e_tot_ha": -115.71695503367678, "converged": true, "nao": 113, "n_atoms": 6, "scf": "density fitting", "seconds": 6.2, "id": "B0024", "name": "methanol", "tier": "A+"}
+{"e_tot_ha": -132.75169031710442, "converged": true, "nao": 138, "n_atoms": 6, "scf": "density fitting", "seconds": 7.1, "id": "B0038", "name": "acetonitrile", "tier": "A+"}
+{"e_tot_ha": -177.83598507425143, "converged": true, "nao": 141, "n_atoms": 6, "scf": "density fitting", "seconds": 7.5, "id": "B0051", "name": "fluoroethene", "tier": "A+"}
+{"e_tot_ha": -132.71580719165672, "converged": true, "nao": 138, "n_atoms": 6, "scf": "density fitting", "seconds": 7.1, "id": "B0061", "name": "isocyanomethane", "tier": "A+"}
+{"e_tot_ha": -277.1102103895306, "converged": true, "nao": 172, "n_atoms": 6, "scf": "density fitting", "seconds": 7.9, "id": "B0072", "name": "1,1-difluoroethene", "tier": "A+"}
+{"e_tot_ha": -265.05714631110175, "converged": true, "nao": 175, "n_atoms": 6, "scf": "density fitting", "seconds": 8.5, "id": "B0084", "name": "Carbonic acid", "tier": "A+"}
+{"e_tot_ha": -264.9316237862006, "converged": true, "nao": 175, "n_atoms": 6, "scf": "density fitting", "seconds": 9.0, "id": "B0093", "name": "Peroxyformic acid", "tier": "A+"}
+{"e_tot_ha": -153.48142427337308, "converged": true, "nao": 166, "n_atoms": 6, "scf": "density fitting", "seconds": 6.9, "id": "B0107", "name": "buta-1,3-diyne", "tier": "A+"}
+{"e_tot_ha": -227.84902745335756, "converged": true, "nao": 172, "n_atoms": 6, "scf": "density fitting", "seconds": 7.8, "id": "B0125", "name": "oxalaldehyde", "tier": "A+"}
+{"e_tot_ha": -376.3611994343595, "converged": true, "nao": 203, "n_atoms": 6, "scf": "density fitting", "seconds": 9.4, "id": "B0144", "name": "1,1,2-trifluoroethene", "tier": "A+"}
+{"e_tot_ha": -410.2542791847576, "converged": true, "nao": 234, "n_atoms": 6, "scf": "density fitting", "seconds": 10.4, "id": "B0363", "name": "Dinitrogen tetroxide", "tier": "A+"}
+{"e_tot_ha": -475.62251030922994, "converged": true, "nao": 234, "n_atoms": 6, "scf": "density fitting", "seconds": 8.7, "id": "B0431", "name": "perfluoroethene", "tier": "A+"}
+{"e_tot_ha": -508.68659629590553, "converged": true, "nao": 234, "n_atoms": 6, "scf": "density fitting", "seconds": 10.4, "id": "B0432", "name": "perfluorohydrazine", "tier": "A+"}
+{"e_tot_ha": -95.83879823901162, "converged": true, "nao": 119, "n_atoms": 7, "scf": "density fitting", "seconds": 8.1, "id": "B0023", "name": "methanamine", "tier": "A+"}
+{"e_tot_ha": -153.827410415082, "converged": true, "nao": 150, "n_atoms": 7, "scf": "density fitting", "seconds": 9.4, "id": "B0037", "name": "acetaldehyde", "tier": "A+"}
+{"e_tot_ha": -116.63884136667568, "converged": true, "nao": 147, "n_atoms": 7, "scf": "density fitting", "seconds": 8.6, "id": "B0039", "name": "allene", "tier": "A+"}
+{"e_tot_ha": -116.60395144117453, "converged": true, "nao": 147, "n_atoms": 7, "scf": "density fitting", "seconds": 8.6, "id": "B0044", "name": "cyclopropene", "tier": "A+"}
+{"e_tot_ha": -190.86510257044984, "converged": true, "nao": 153, "n_atoms": 7, "scf": "density fitting", "seconds": 10.3, "id": "B0058", "name": "hydroperoxymethane", "tier": "A+"}
+{"e_tot_ha": -153.78641433635286, "converged": true, "nao": 150, "n_atoms": 7, "scf": "density fitting", "seconds": 8.5, "id": "B0064", "name": "oxirane", "tier": "A+"}
+{"e_tot_ha": -116.63833110975466, "converged": true, "nao": 147, "n_atoms": 7, "scf": "density fitting", "seconds": 8.3, "id": "B0067", "name": "prop-1-yne", "tier": "A+"}
+{"e_tot_ha": -170.83084537815725, "converged": true, "nao": 175, "n_atoms": 7, "scf": "density fitting", "seconds": 9.4, "id": "B0098", "name": "acrylonitrile", "tier": "A+"}
+{"e_tot_ha": -245.03385414319175, "converged": true, "nao": 181, "n_atoms": 7, "scf": "density fitting", "seconds": 11.1, "id": "B0122", "name": "methyl nitrite", "tier": "A+"}
+{"e_tot_ha": -245.03876738373984, "converged": true, "nao": 181, "n_atoms": 7, "scf": "density fitting", "seconds": 10.2, "id": "B0124", "name": "nitromethane", "tier": "A+"}
+{"e_tot_ha": -485.43230449162445, "converged": true, "nao": 274, "n_atoms": 7, "scf": "density fitting", "seconds": 15.2, "id": "B0585", "name": "Dinitrogen pentoxide", "tier": "A+"}
+{"e_tot_ha": -79.792137277654, "converged": true, "nao": 128, "n_atoms": 8, "scf": "density fitting", "seconds": 7.0, "id": "B0013", "name": "ethane", "tier": "A+"}
+{"e_tot_ha": -133.90784232293828, "converged": true, "nao": 156, "n_atoms": 8, "scf": "density fitting", "seconds": 11.2, "id": "B0040", "name": "aziridine", "tier": "A+"}
+{"e_tot_ha": -179.05864275400603, "converged": true, "nao": 159, "n_atoms": 8, "scf": "density fitting", "seconds": 10.2, "id": "B0050", "name": "ethyl fluoride", "tier": "A+"}
+{"e_tot_ha": -278.34065773055147, "converged": true, "nao": 190, "n_atoms": 8, "scf": "density fitting", "seconds": 11.6, "id": "B0071", "name": "1,1-difluoroethane", "tier": "A+"}
+{"e_tot_ha": -278.3205617753239, "converged": true, "nao": 190, "n_atoms": 8, "scf": "density fitting", "seconds": 10.4, "id": "B0076", "name": "1,2-difluoroethane", "tier": "A+"}
+{"e_tot_ha": -229.10657285990635, "converged": true, "nao": 190, "n_atoms": 8, "scf": "density fitting", "seconds": 12.3, "id": "B0095", "name": "acetic acid", "tier": "A+"}
+{"e_tot_ha": -191.91200920457646, "converged": true, "nao": 187, "n_atoms": 8, "scf": "density fitting", "seconds": 12.3, "id": "B0097", "name": "acrolein", "tier": "A+"}
+{"e_tot_ha": -154.72086981070726, "converged": true, "nao": 184, "n_atoms": 8, "scf": "density fitting", "seconds": 12.2, "id": "B0101", "name": "but-1-en-3-yne", "tier": "A+"}
+{"e_tot_ha": -229.0795011468736, "converged": true, "nao": 190, "n_atoms": 8, "scf": "density fitting", "seconds": 12.3, "id": "B0121", "name": "methyl formate", "tier": "A+"}
+{"e_tot_ha": -225.2933208750935, "converged": true, "nao": 187, "n_atoms": 8, "scf": "density fitting", "seconds": 11.3, "id": "B0140", "name": "urea", "tier": "A+"}
+{"e_tot_ha": -378.3968066394916, "converged": true, "nao": 252, "n_atoms": 8, "scf": "density fitting", "seconds": 15.9, "id": "B0370", "name": "Oxalic acid", "tier": "A+"}
+{"e_tot_ha": -675.4358887497979, "converged": true, "nao": 314, "n_atoms": 8, "scf": "density fitting", "seconds": 15.9, "id": "B0892", "name": "perfluoroethane", "tier": "A+"}
+{"e_tot_ha": -117.86591409469763, "converged": true, "nao": 165, "n_atoms": 9, "scf": "density fitting", "seconds": 11.0, "id": "B0043", "name": "cyclopropane", "tier": "A+"}
+{"e_tot_ha": -155.02594910552702, "converged": true, "nao": 168, "n_atoms": 9, "scf": "density fitting", "seconds": 12.2, "id": "B0048", "name": "ethanol", "tier": "A+"}
+{"e_tot_ha": -155.00762780775662, "converged": true, "nao": 168, "n_atoms": 9, "scf": "density fitting", "seconds": 12.2, "id": "B0062", "name": "methoxymethane", "tier": "A+"}
+{"e_tot_ha": -117.87537625668129, "converged": true, "nao": 165, "n_atoms": 9, "scf": "density fitting", "seconds": 12.1, "id": "B0066", "name": "prop-1-ene", "tier": "A+"}
+{"e_tot_ha": -254.29254942779318, "converged": true, "nao": 199, "n_atoms": 9, "scf": "density fitting", "seconds": 14.9, "id": "B0080", "name": "2-Fluoroethanol", "tier": "A+"}
+{"e_tot_ha": -209.22232350048208, "converged": true, "nao": 196, "n_atoms": 9, "scf": "density fitting", "seconds": 14.9, "id": "B0094", "name": "acetamide", "tier": "A+"}
+{"e_tot_ha": -230.02840196913667, "converged": true, "nao": 224, "n_atoms": 9, "scf": "density fitting", "seconds": 15.6, "id": "B0222", "name": "furan", "tier": "A+"}
+{"e_tot_ha": -135.13345564122451, "converged": true, "nao": 174, "n_atoms": 10, "scf": "density fitting", "seconds": 15.8, "id": "B0046", "name": "dimethylamine", "tier": "A+"}
+{"e_tot_ha": -135.1459549444073, "converged": true, "nao": 174, "n_atoms": 10, "scf": "density fitting", "seconds": 16.1, "id": "B0047", "name": "ethanamine", "tier": "A+"}
+{"e_tot_ha": -230.26200077928658, "converged": true, "nao": 208, "n_atoms": 10, "scf": "density fitting", "seconds": 18.5, "id": "B0086", "name": "Glycol", "tier": "A+"}
+{"e_tot_ha": -155.94186417476948, "converged": true, "nao": 202, "n_atoms": 10, "scf": "density fitting", "seconds": 17.5, "id": "B0103", "name": "but-1-yne", "tier": "A+"}
+{"e_tot_ha": -155.95021162451565, "converged": true, "nao": 202, "n_atoms": 10, "scf": "density fitting", "seconds": 15.0, "id": "B0104", "name": "but-2-yne", "tier": "A+"}
+{"e_tot_ha": -155.94556747714253, "converged": true, "nao": 202, "n_atoms": 10, "scf": "density fitting", "seconds": 16.9, "id": "B0105", "name": "buta-1,2-diene", "tier": "A+"}
+{"e_tot_ha": -155.96276809803734, "converged": true, "nao": 202, "n_atoms": 10, "scf": "density fitting", "seconds": 16.1, "id": "B0106", "name": "buta-1,3-diene", "tier": "A+"}
+{"e_tot_ha": -155.94719959723744, "converged": true, "nao": 202, "n_atoms": 10, "scf": "density fitting", "seconds": 16.5, "id": "B0111", "name": "cyclobutene", "tier": "A+"}
+{"e_tot_ha": -230.17418327521472, "converged": true, "nao": 208, "n_atoms": 10, "scf": "density fitting", "seconds": 19.4, "id": "B0115", "name": "ethyl hydroperoxide", "tier": "A+"}
+{"e_tot_ha": -193.14328673323274, "converged": true, "nao": 205, "n_atoms": 10, "scf": "density fitting", "seconds": 17.7, "id": "B0132", "name": "propan-2-one", "tier": "A+"}
+{"e_tot_ha": -193.1323666953017, "converged": true, "nao": 205, "n_atoms": 10, "scf": "density fitting", "seconds": 17.9, "id": "B0134", "name": "propionaldehyde", "tier": "A+"}
+{"e_tot_ha": -284.34665043234804, "converged": true, "nao": 236, "n_atoms": 10, "scf": "density fitting", "seconds": 19.7, "id": "B0190", "name": "Nitroethane", "tier": "A+"}
+{"e_tot_ha": -284.460446689872, "converged": true, "nao": 236, "n_atoms": 10, "scf": "density fitting", "seconds": 20.8, "id": "B0223", "name": "glycine", "tier": "A+"}
+{"e_tot_ha": -342.44194605432267, "converged": true, "nao": 267, "n_atoms": 10, "scf": "density fitting", "seconds": 22.0, "id": "B0290", "name": "1,3-dioxolan-2-one", "tier": "A+"}
+{"e_tot_ha": -119.09644045708231, "converged": true, "nao": 183, "n_atoms": 11, "scf": "density fitting", "seconds": 15.4, "id": "B0068", "name": "propane", "tier": "A+"}
+{"e_tot_ha": -194.08060329407513, "converged": true, "nao": 239, "n_atoms": 11, "scf": "density fitting", "seconds": 21.9, "id": "B0210", "name": "cyclopenta-1,3-diene", "tier": "A+"}
+{"e_tot_ha": -268.3883927072121, "converged": true, "nao": 245, "n_atoms": 11, "scf": "density fitting", "seconds": 23.4, "id": "B0219", "name": "ethyl formate", "tier": "A+"}
+{"e_tot_ha": -268.3953666340591, "converged": true, "nao": 245, "n_atoms": 11, "scf": "density fitting", "seconds": 24.0, "id": "B0232", "name": "methyl acetate", "tier": "A+"}
+{"e_tot_ha": -268.4113198416704, "converged": true, "nao": 245, "n_atoms": 11, "scf": "density fitting", "seconds": 24.1, "id": "B0253", "name": "propionic acid", "tier": "A+"}
+{"e_tot_ha": -248.27562932951673, "converged": true, "nao": 267, "n_atoms": 11, "scf": "density fitting", "seconds": 26.2, "id": "B0440", "name": "pyridine", "tier": "A+"}
+{"e_tot_ha": -157.18520604603265, "converged": true, "nao": 220, "n_atoms": 12, "scf": "density fitting", "seconds": 25.4, "id": "B0083", "name": "2-methylprop-1-ene", "tier": "A+"}
+{"e_tot_ha": -157.17925201139832, "converged": true, "nao": 220, "n_atoms": 12, "scf": "density fitting", "seconds": 24.2, "id": "B0102", "name": "but-1-ene", "tier": "A+"}
+{"e_tot_ha": -157.1728216369811, "converged": true, "nao": 220, "n_atoms": 12, "scf": "density fitting", "seconds": 20.3, "id": "B0110", "name": "cyclobutane", "tier": "A+"}
+{"e_tot_ha": -194.31688006309255, "converged": true, "nao": 223, "n_atoms": 12, "scf": "density fitting", "seconds": 21.9, "id": "B0120", "name": "methoxyethane", "tier": "A+"}
+{"e_tot_ha": -194.33012754273327, "converged": true, "nao": 223, "n_atoms": 12, "scf": "density fitting", "seconds": 22.5, "id": "B0129", "name": "propan-1-ol", "tier": "A+"}
+{"e_tot_ha": -194.33591579552493, "converged": true, "nao": 223, "n_atoms": 12, "scf": "density fitting", "seconds": 22.3, "id": "B0131", "name": "propan-2-ol", "tier": "A+"}
+{"e_tot_ha": -306.48635313032986, "converged": true, "nao": 282, "n_atoms": 12, "scf": "density fitting", "seconds": 30.3, "id": "B0311", "name": "2,3-Butanedione", "tier": "A+"}
+{"e_tot_ha": -232.22692510028597, "converged": true, "nao": 276, "n_atoms": 12, "scf": "density fitting", "seconds": 22.9, "id": "B0373", "name": "benzene", "tier": "A+"}
+{"e_tot_ha": -232.17113292005823, "converged": true, "nao": 276, "n_atoms": 12, "scf": "density fitting", "seconds": 29.5, "id": "B0404", "name": "fulvene", "tier": "A+"}
+{"e_tot_ha": -232.11037792148758, "converged": true, "nao": 276, "n_atoms": 12, "scf": "density fitting", "seconds": 25.1, "id": "B0411", "name": "hexa-2,4-diyne", "tier": "A+"}
+{"e_tot_ha": -331.4965997499141, "converged": true, "nao": 307, "n_atoms": 12, "scf": "density fitting", "seconds": 31.7, "id": "B0586", "name": "Fluorobenzene", "tier": "A+"}
+{"e_tot_ha": -827.7908095676661, "converged": true, "nao": 462, "n_atoms": 12, "scf": "density fitting", "seconds": 39.4, "id": "B1531", "name": "Hexafluorobenzene", "tier": "A+"}
+{"e_tot_ha": -174.45012384083998, "converged": true, "nao": 229, "n_atoms": 13, "scf": "density fitting", "seconds": 27.3, "id": "B0128", "name": "propan-1-amine", "tier": "A+"}
+{"e_tot_ha": -174.45436551557995, "converged": true, "nao": 229, "n_atoms": 13, "scf": "density fitting", "seconds": 28.7, "id": "B0130", "name": "propan-2-amine", "tier": "A+"}
+{"e_tot_ha": -174.43223493301952, "converged": true, "nao": 229, "n_atoms": 13, "scf": "density fitting", "seconds": 28.3, "id": "B0139", "name": "trimethylamine", "tier": "A+"}
+{"e_tot_ha": -232.4481722209558, "converged": true, "nao": 260, "n_atoms": 13, "scf": "density fitting", "seconds": 30.2, "id": "B0204", "name": "butan-2-one", "tier": "A+"}
+{"e_tot_ha": -232.43633337199483, "converged": true, "nao": 260, "n_atoms": 13, "scf": "density fitting", "seconds": 29.1, "id": "B0205", "name": "butyraldehyde", "tier": "A+"}
+{"e_tot_ha": -195.29233854828124, "converged": true, "nao": 257, "n_atoms": 13, "scf": "density fitting", "seconds": 26.4, "id": "B0212", "name": "cyclopentene", "tier": "A+"}
+{"e_tot_ha": -232.41114986308776, "converged": true, "nao": 260, "n_atoms": 13, "scf": "density fitting", "seconds": 29.4, "id": "B0218", "name": "ethoxyethene", "tier": "A+"}
+{"e_tot_ha": -195.27205434882202, "converged": true, "nao": 257, "n_atoms": 13, "scf": "density fitting", "seconds": 28.8, "id": "B0228", "name": "isoprene", "tier": "A+"}
+{"e_tot_ha": -307.47050194868984, "converged": true, "nao": 316, "n_atoms": 13, "scf": "density fitting", "seconds": 35.0, "id": "B0657", "name": "phenol", "tier": "A+"}
+{"e_tot_ha": -324.4912657942742, "converged": true, "nao": 341, "n_atoms": 13, "scf": "density fitting", "seconds": 36.2, "id": "B0812", "name": "benzonitrile", "tier": "A+"}
+{"e_tot_ha": -158.40081854487264, "converged": true, "nao": 238, "n_atoms": 14, "scf": "density fitting", "seconds": 25.5, "id": "B0108", "name": "butane", "tier": "A+"}
+{"e_tot_ha": -158.4030176344723, "converged": true, "nao": 238, "n_atoms": 14, "scf": "density fitting", "seconds": 26.8, "id": "B0118", "name": "isobutane", "tier": "A+"}
+{"e_tot_ha": -287.59220749969916, "converged": true, "nao": 322, "n_atoms": 14, "scf": "density fitting", "seconds": 41.7, "id": "B0597", "name": "aniline", "tier": "A+"}
+{"e_tot_ha": -308.3807792102302, "converged": true, "nao": 350, "n_atoms": 14, "scf": "density fitting", "seconds": 46.8, "id": "B0802", "name": "Phenylacetylene", "tier": "A+"}
+{"e_tot_ha": -457.0306801520503, "converged": true, "nao": 362, "n_atoms": 14, "scf": "density fitting", "seconds": 50.1, "id": "B0803", "name": "Succinic acid", "tier": "A+"}
+{"e_tot_ha": -345.5725534141653, "converged": true, "nao": 353, "n_atoms": 14, "scf": "density fitting", "seconds": 49.2, "id": "B0811", "name": "benzaldehyde", "tier": "A+"}
+{"e_tot_ha": -444.86960854022175, "converged": true, "nao": 384, "n_atoms": 14, "scf": "density fitting", "seconds": 52.8, "id": "B1032", "name": "Benzoyl fluoride", "tier": "A+"}
+{"e_tot_ha": -436.78132899447985, "converged": true, "nao": 384, "n_atoms": 14, "scf": "density fitting", "seconds": 54.5, "id": "B1041", "name": "Nitrobenzene", "tier": "A+"}
+{"e_tot_ha": -233.64628353792622, "converged": true, "nao": 278, "n_atoms": 15, "scf": "density fitting", "seconds": 42.7, "id": "B0176", "name": "2-methylpropan-2-ol", "tier": "A+"}
+{"e_tot_ha": -233.63436932118907, "converged": true, "nao": 278, "n_atoms": 15, "scf": "density fitting", "seconds": 40.2, "id": "B0203", "name": "butan-1-ol", "tier": "A+"}
+{"e_tot_ha": -196.50838247679755, "converged": true, "nao": 275, "n_atoms": 15, "scf": "density fitting", "seconds": 35.2, "id": "B0211", "name": "cyclopentane", "tier": "A+"}
+{"e_tot_ha": -233.62606347301195, "converged": true, "nao": 278, "n_atoms": 15, "scf": "density fitting", "seconds": 35.4, "id": "B0217", "name": "ethoxyethane", "tier": "A+"}
+{"e_tot_ha": -271.4807076709107, "converged": true, "nao": 331, "n_atoms": 15, "scf": "density fitting", "seconds": 49.5, "id": "B0462", "name": "1,3,5-cycloheptatriene", "tier": "A+"}
+{"e_tot_ha": -271.46006359865, "converged": true, "nao": 331, "n_atoms": 15, "scf": "density fitting", "seconds": 45.2, "id": "B0599", "name": "bicyclo[2.2.1]hepta-2,5-diene", "tier": "A+"}
+{"e_tot_ha": -271.53466591127693, "converged": true, "nao": 331, "n_atoms": 15, "scf": "density fitting", "seconds": 39.9, "id": "B0667", "name": "toluene", "tier": "A+"}
+{"e_tot_ha": -420.8491605974572, "converged": true, "nao": 393, "n_atoms": 15, "scf": "density fitting", "seconds": 59.2, "id": "B1044", "name": "benzoic acid", "tier": "A+"}
+{"e_tot_ha": -213.76350056605986, "converged": true, "nao": 284, "n_atoms": 16, "scf": "density fitting", "seconds": 48.4, "id": "B0175", "name": "2-methylpropan-2-amine", "tier": "A+"}
+{"e_tot_ha": -234.60421255507222, "converged": true, "nao": 312, "n_atoms": 16, "scf": "density fitting", "seconds": 44.2, "id": "B0390", "name": "cyclohexene", "tier": "A+"}
+{"e_tot_ha": -234.5663265426524, "converged": true, "nao": 312, "n_atoms": 16, "scf": "density fitting", "seconds": 45.4, "id": "B0410", "name": "hexa-1,5-diene", "tier": "A+"}
+{"e_tot_ha": -346.7587592908044, "converged": true, "nao": 371, "n_atoms": 16, "scf": "density fitting", "seconds": 61.8, "id": "B0808", "name": "anisole", "tier": "A+"}
+{"e_tot_ha": -309.619621030339, "converged": true, "nao": 368, "n_atoms": 16, "scf": "density fitting", "seconds": 49.1, "id": "B0898", "name": "styrene", "tier": "A+"}
+{"e_tot_ha": -197.7065648834821, "converged": true, "nao": 293, "n_atoms": 17, "scf": "density fitting", "seconds": 47.6, "id": "B0227", "name": "isopentane", "tier": "A+"}
+{"e_tot_ha": -197.71074117816187, "converged": true, "nao": 293, "n_atoms": 17, "scf": "density fitting", "seconds": 46.1, "id": "B0236", "name": "neopentane", "tier": "A+"}
+{"e_tot_ha": -197.70515923265577, "converged": true, "nao": 293, "n_atoms": 17, "scf": "density fitting", "seconds": 41.8, "id": "B0248", "name": "pentane", "tier": "A+"}
+{"e_tot_ha": -347.74095086273087, "converged": true, "nao": 405, "n_atoms": 17, "scf": "density fitting", "seconds": 70.2, "id": "B1033", "name": "Indene", "tier": "A+"}
+{"e_tot_ha": -384.88662379200736, "converged": true, "nao": 408, "n_atoms": 17, "scf": "density fitting", "seconds": 74.2, "id": "B1042", "name": "acetophenone", "tier": "A+"}
+{"e_tot_ha": -235.82266246046498, "converged": true, "nao": 330, "n_atoms": 18, "scf": "density fitting", "seconds": 51.2, "id": "B0389", "name": "cyclohexane", "tier": "A+"}
+{"e_tot_ha": -235.81555626184516, "converged": true, "nao": 330, "n_atoms": 18, "scf": "density fitting", "seconds": 58.8, "id": "B0418", "name": "methylcyclopentane", "tier": "A+"}
+{"e_tot_ha": -310.8390284580259, "converged": true, "nao": 386, "n_atoms": 18, "scf": "density fitting", "seconds": 61.0, "id": "B0799", "name": "Ethylbenzene", "tier": "A+"}
+{"e_tot_ha": -385.8696507662633, "converged": true, "nao": 442, "n_atoms": 18, "scf": "density fitting", "seconds": 72.6, "id": "B1409", "name": "naphthalene", "tier": "A+"}
+{"e_tot_ha": -348.95373108026985, "converged": true, "nao": 423, "n_atoms": 19, "scf": "density fitting", "seconds": 78.9, "id": "B1084", "name": "indane", "tier": "A+"}
+{"e_tot_ha": -237.01333624649016, "converged": true, "nao": 348, "n_atoms": 20, "scf": "density fitting", "seconds": 68.3, "id": "B0308", "name": "2,2-dimethylbutane", "tier": "A+"}
+{"e_tot_ha": -237.0110835818178, "converged": true, "nao": 348, "n_atoms": 20, "scf": "density fitting", "seconds": 62.8, "id": "B0316", "name": "2,3-dimethylbutane", "tier": "A+"}
+{"e_tot_ha": -237.01089671248025, "converged": true, "nao": 348, "n_atoms": 20, "scf": "density fitting", "seconds": 66.6, "id": "B0335", "name": "2-methylpentane", "tier": "A+"}
+{"e_tot_ha": -237.00992008788666, "converged": true, "nao": 348, "n_atoms": 20, "scf": "density fitting", "seconds": 65.2, "id": "B0352", "name": "3-methylpentane", "tier": "A+"}
+{"e_tot_ha": -237.0095282441625, "converged": true, "nao": 348, "n_atoms": 20, "scf": "density fitting", "seconds": 57.9, "id": "B0412", "name": "hexane", "tier": "A+"}
+{"e_tot_ha": -275.11749551155157, "converged": true, "nao": 385, "n_atoms": 21, "scf": "density fitting", "seconds": 76.3, "id": "B0608", "name": "cycloheptane", "tier": "A+"}
+{"e_tot_ha": -276.31390087130364, "converged": true, "nao": 403, "n_atoms": 23, "scf": "density fitting", "seconds": 73.9, "id": "B0651", "name": "n-Heptane", "tier": "A+"}
+{"e_tot_ha": -539.505248273027, "converged": true, "nao": 608, "n_atoms": 24, "scf": "density fitting", "seconds": 147.3, "id": "B1564", "name": "anthracene", "tier": "A+"}
+{"e_tot_ha": -539.5166405750443, "converged": true, "nao": 608, "n_atoms": 24, "scf": "density fitting", "seconds": 151.1, "id": "B1566", "name": "phenanthrene", "tier": "A+"}
+{"e_tot_ha": -315.6208257352134, "converged": true, "nao": 458, "n_atoms": 26, "scf": "density fitting", "seconds": 119.8, "id": "B0699", "name": "2,2,4-Trimethylpentane", "tier": "A+"}
+{"e_tot_ha": -315.6182813935448, "converged": true, "nao": 458, "n_atoms": 26, "scf": "density fitting", "seconds": 96.1, "id": "B0882", "name": "n-Octane", "tier": "A+"}
+{"e_tot_ha": -354.921837682091, "converged": true, "nao": 513, "n_atoms": 29, "scf": "density fitting", "seconds": 136.5, "id": "B1093", "name": "n-nonane", "tier": "A+"}
+{"e_tot_ha": -394.2261686708438, "converged": true, "nao": 568, "n_atoms": 32, "scf": "density fitting", "seconds": 162.2, "id": "B1366", "name": "decane", "tier": "A+"}
+{"e_tot_ha": -304.9539522756883, "converged": true, "nao": 157, "n_atoms": 4, "scf": "density fitting", "seconds": 4.8, "id": "B0092", "name": "Nitryl fluoride", "tier": "A"}
+{"e_tot_ha": -429.3582584498605, "converged": true, "nao": 197, "n_atoms": 5, "scf": "density fitting", "seconds": 6.6, "id": "B0191", "name": "Nitrogen trifluoride oxide", "tier": "A"}
+{"e_tot_ha": -380.0801644052774, "converged": true, "nao": 197, "n_atoms": 5, "scf": "density fitting", "seconds": 8.0, "id": "B0224", "name": "hypofluorous nitric anhydride", "tier": "A"}
+{"e_tot_ha": -169.89008470268078, "converged": true, "nao": 141, "n_atoms": 6, "scf": "density fitting", "seconds": 7.6, "id": "B0055", "name": "formimidic acid", "tier": "A"}
+{"e_tot_ha": -430.5507451700691, "converged": true, "nao": 231, "n_atoms": 6, "scf": "density fitting", "seconds": 9.4, "id": "B0304", "name": "2,2,2-trifluoroacetonitrile", "tier": "A"}
+{"e_tot_ha": -299.0092879831441, "converged": true, "nao": 225, "n_atoms": 6, "scf": "density fitting", "seconds": 10.7, "id": "B0384", "name": "carbonyl cyanide", "tier": "A"}
+{"e_tot_ha": -512.6983449526717, "converged": true, "nao": 237, "n_atoms": 6, "scf": "density fitting", "seconds": 10.4, "id": "B0451", "name": "trifluoromethyl hypofluorite", "tier": "A"}
+{"e_tot_ha": -253.12730867322625, "converged": true, "nao": 181, "n_atoms": 7, "scf": "density fitting", "seconds": 9.6, "id": "B0096", "name": "acetyl fluoride", "tier": "A"}
+{"e_tot_ha": -258.29087161044106, "converged": true, "nao": 203, "n_atoms": 7, "scf": "density fitting", "seconds": 13.0, "id": "B0178", "name": "2H-tetrazole", "tier": "A"}
+{"e_tot_ha": -224.9976278962336, "converged": true, "nao": 203, "n_atoms": 7, "scf": "density fitting", "seconds": 10.6, "id": "B0230", "name": "malononitrile", "tier": "A"}
+{"e_tot_ha": -246.05351756304486, "converged": true, "nao": 215, "n_atoms": 8, "scf": "density fitting", "seconds": 15.2, "id": "B0229", "name": "isoxazole", "tier": "A"}
+{"e_tot_ha": -320.235547800241, "converged": true, "nao": 221, "n_atoms": 8, "scf": "density fitting", "seconds": 15.5, "id": "B0234", "name": "methyl nitrate", "tier": "A"}
+{"e_tot_ha": -246.09124224463088, "converged": true, "nao": 215, "n_atoms": 8, "scf": "density fitting", "seconds": 14.1, "id": "B0239", "name": "oxazole", "tier": "A"}
+{"e_tot_ha": -341.2247201544528, "converged": true, "nao": 249, "n_atoms": 8, "scf": "density fitting", "seconds": 15.5, "id": "B0289", "name": "1,3-dioxol-2-one", "tier": "A"}
+{"e_tot_ha": -263.08869890277424, "converged": true, "nao": 240, "n_atoms": 8, "scf": "density fitting", "seconds": 14.5, "id": "B0405", "name": "fumaronitrile", "tier": "A"}
+{"e_tot_ha": -151.16270171568453, "converged": true, "nao": 165, "n_atoms": 9, "scf": "density fitting", "seconds": 13.4, "id": "B0063", "name": "methylhydrazine", "tier": "A"}
+{"e_tot_ha": -172.05531397865212, "converged": true, "nao": 193, "n_atoms": 9, "scf": "density fitting", "seconds": 13.3, "id": "B0135", "name": "propiononitrile", "tier": "A"}
+{"e_tot_ha": -226.20818316358498, "converged": true, "nao": 221, "n_atoms": 9, "scf": "density fitting", "seconds": 16.8, "id": "B0160", "name": "1H-pyrazole", "tier": "A"}
+{"e_tot_ha": -267.168148066267, "converged": true, "nao": 227, "n_atoms": 9, "scf": "density fitting", "seconds": 17.5, "id": "B0177", "name": "2-oxopropanal", "tier": "A"}
+{"e_tot_ha": -267.17667182967307, "converged": true, "nao": 227, "n_atoms": 9, "scf": "density fitting", "seconds": 17.6, "id": "B0240", "name": "oxetan-2-one", "tier": "A"}
+{"e_tot_ha": -280.3841829908208, "converged": true, "nao": 249, "n_atoms": 9, "scf": "density fitting", "seconds": 16.5, "id": "B0283", "name": "1,3,5-triazine", "tier": "A"}
+{"e_tot_ha": -452.8572705519098, "converged": true, "nao": 261, "n_atoms": 9, "scf": "density fitting", "seconds": 16.7, "id": "B0305", "name": "2,2,2-trifluoroethanol", "tier": "A"}
+{"e_tot_ha": -415.7043158899076, "converged": true, "nao": 258, "n_atoms": 9, "scf": "density fitting", "seconds": 16.6, "id": "B0337", "name": "3,3,3-trifluoroprop-1-ene", "tier": "A"}
+{"e_tot_ha": -379.3487080278106, "converged": true, "nao": 286, "n_atoms": 9, "scf": "density fitting", "seconds": 20.6, "id": "B0588", "name": "Maleic anhydride", "tier": "A"}
+{"e_tot_ha": -449.56831949189075, "converged": true, "nao": 289, "n_atoms": 9, "scf": "density fitting", "seconds": 24.0, "id": "B0627", "name": "dinitromethane", "tier": "A"}
+{"e_tot_ha": -355.33504177860783, "converged": true, "nao": 305, "n_atoms": 9, "scf": "density fitting", "seconds": 22.6, "id": "B0908", "name": "tricyanoethylene", "tier": "A"}
+{"e_tot_ha": -701.330506651716, "converged": true, "nao": 348, "n_atoms": 9, "scf": "density fitting", "seconds": 29.8, "id": "B0917", "name": "1,1,2,3,3-pentafluoroguanidine", "tier": "A"}
+{"e_tot_ha": -746.5433959508542, "converged": true, "nao": 351, "n_atoms": 9, "scf": "density fitting", "seconds": 27.7, "id": "B1035", "name": "N,N,N',N',1,1-hexafluoromethanediamine", "tier": "A"}
+{"e_tot_ha": -409.4576796444878, "converged": true, "nao": 333, "n_atoms": 9, "scf": "density fitting", "seconds": 20.9, "id": "B1090", "name": "methanetetracarbonitrile", "tier": "A"}
+{"e_tot_ha": -230.15928102310238, "converged": true, "nao": 208, "n_atoms": 10, "scf": "density fitting", "seconds": 18.6, "id": "B0070", "name": "(methylperoxy)methane", "tier": "A"}
+{"e_tot_ha": -155.91716815022772, "converged": true, "nao": 202, "n_atoms": 10, "scf": "density fitting", "seconds": 17.9, "id": "B0079", "name": "1-methylcycloprop-1-ene", "tier": "A"}
+{"e_tot_ha": -193.0981736125646, "converged": true, "nao": 205, "n_atoms": 10, "scf": "density fitting", "seconds": 18.5, "id": "B0082", "name": "2-methyloxirane", "tier": "A"}
+{"e_tot_ha": -155.9255022589003, "converged": true, "nao": 202, "n_atoms": 10, "scf": "density fitting", "seconds": 16.4, "id": "B0100", "name": "bicyclo[1.1.0]butane", "tier": "A"}
+{"e_tot_ha": -155.93587947033353, "converged": true, "nao": 202, "n_atoms": 10, "scf": "density fitting", "seconds": 17.8, "id": "B0123", "name": "methylenecyclopropane", "tier": "A"}
+{"e_tot_ha": -193.09455096521543, "converged": true, "nao": 205, "n_atoms": 10, "scf": "density fitting", "seconds": 17.6, "id": "B0126", "name": "oxetane", "tier": "A"}
+{"e_tot_ha": -210.16413293623302, "converged": true, "nao": 230, "n_atoms": 10, "scf": "density fitting", "seconds": 18.3, "id": "B0161", "name": "1H-pyrrole", "tier": "A"}
+{"e_tot_ha": -210.1364235292615, "converged": true, "nao": 230, "n_atoms": 10, "scf": "density fitting", "seconds": 17.9, "id": "B0201", "name": "but-3-enenitrile", "tier": "A"}
+{"e_tot_ha": -210.13126326039009, "converged": true, "nao": 230, "n_atoms": 10, "scf": "density fitting", "seconds": 18.9, "id": "B0213", "name": "cyclopropanecarbonitrile", "tier": "A"}
+{"e_tot_ha": -210.142028204804, "converged": true, "nao": 230, "n_atoms": 10, "scf": "density fitting", "seconds": 17.6, "id": "B0260", "name": "trans-crotonitrile", "tier": "A"}
+{"e_tot_ha": -305.26485524717197, "converged": true, "nao": 264, "n_atoms": 10, "scf": "density fitting", "seconds": 21.4, "id": "B0355", "name": "4-methyleneoxetan-2-one", "tier": "A"}
+{"e_tot_ha": -338.65457619324144, "converged": true, "nao": 264, "n_atoms": 10, "scf": "density fitting", "seconds": 21.9, "id": "B0422", "name": "oxalamide", "tier": "A"}
+{"e_tot_ha": -264.32065512157135, "converged": true, "nao": 258, "n_atoms": 10, "scf": "density fitting", "seconds": 19.2, "id": "B0438", "name": "pyrazine", "tier": "A"}
+{"e_tot_ha": -264.291143571815, "converged": true, "nao": 258, "n_atoms": 10, "scf": "density fitting", "seconds": 21.0, "id": "B0439", "name": "pyridazine", "tier": "A"}
+{"e_tot_ha": -264.3281230437821, "converged": true, "nao": 258, "n_atoms": 10, "scf": "density fitting", "seconds": 21.1, "id": "B0441", "name": "pyrimidine", "tier": "A"}
+{"e_tot_ha": -264.3124468933164, "converged": true, "nao": 258, "n_atoms": 10, "scf": "density fitting", "seconds": 18.2, "id": "B0444", "name": "succinonitrile", "tier": "A"}
+{"e_tot_ha": -447.5780995048742, "converged": true, "nao": 370, "n_atoms": 10, "scf": "density fitting", "seconds": 29.3, "id": "B1430", "name": "tetracyanoethylene", "tier": "A"}
+{"e_tot_ha": -218.3629047594387, "converged": true, "nao": 214, "n_atoms": 11, "scf": "density fitting", "seconds": 21.3, "id": "B0078", "name": "1-fluoropropane", "tier": "A"}
+{"e_tot_ha": -218.3701506943331, "converged": true, "nao": 214, "n_atoms": 11, "scf": "density fitting", "seconds": 20.0, "id": "B0081", "name": "2-Fluoropropane", "tier": "A"}
+{"e_tot_ha": -173.22424291514815, "converged": true, "nao": 211, "n_atoms": 11, "scf": "density fitting", "seconds": 21.6, "id": "B0112", "name": "cyclopropanamine", "tier": "A"}
+{"e_tot_ha": -231.1888390761035, "converged": true, "nao": 242, "n_atoms": 11, "scf": "density fitting", "seconds": 23.3, "id": "B0141", "name": "(vinyloxy)ethene", "tier": "A"}
+{"e_tot_ha": -264.58812579723104, "converged": true, "nao": 242, "n_atoms": 11, "scf": "density fitting", "seconds": 23.9, "id": "B0157", "name": "1-methylurea", "tier": "A"}
+{"e_tot_ha": -231.22185426140058, "converged": true, "nao": 242, "n_atoms": 11, "scf": "density fitting", "seconds": 22.1, "id": "B0209", "name": "cyclobutanone", "tier": "A"}
+{"e_tot_ha": -359.54472990878287, "converged": true, "nao": 276, "n_atoms": 11, "scf": "density fitting", "seconds": 26.9, "id": "B0402", "name": "ethyl nitrate", "tier": "A"}
+{"e_tot_ha": -654.0958518187252, "converged": true, "nao": 397, "n_atoms": 11, "scf": "density fitting", "seconds": 44.2, "id": "B1342", "name": "Trinitromethane", "tier": "A"}
+{"e_tot_ha": -901.0148122564807, "converged": true, "nao": 428, "n_atoms": 11, "scf": "density fitting", "seconds": 46.4, "id": "B1469", "name": "N,N,N',N',N'',N'',1-heptafluoromethanetriamine", "tier": "A"}
+{"e_tot_ha": -753.3530689611662, "converged": true, "nao": 428, "n_atoms": 11, "scf": "density fitting", "seconds": 50.6, "id": "B1484", "name": "fluorotrinitromethane", "tier": "A"}
+{"e_tot_ha": -913.2768581874279, "converged": true, "nao": 431, "n_atoms": 11, "scf": "density fitting", "seconds": 42.6, "id": "B1498", "name": "octafluoropropane", "tier": "A"}
+{"e_tot_ha": -190.45780941889277, "converged": true, "nao": 220, "n_atoms": 12, "scf": "density fitting", "seconds": 28.3, "id": "B0073", "name": "1,1-dimethylhydrazine", "tier": "A"}
+{"e_tot_ha": -190.45777254690717, "converged": true, "nao": 220, "n_atoms": 12, "scf": "density fitting", "seconds": 23.9, "id": "B0074", "name": "1,2- Dimethyl hydrazine", "tier": "A"}
+{"e_tot_ha": -190.5015402385102, "converged": true, "nao": 220, "n_atoms": 12, "scf": "density fitting", "seconds": 24.2, "id": "B0114", "name": "ethane-1,2-diamine", "tier": "A"}
+{"e_tot_ha": -248.50230670309466, "converged": true, "nao": 251, "n_atoms": 12, "scf": "density fitting", "seconds": 27.6, "id": "B0185", "name": "N,N'-dimethylformamide", "tier": "A"}
+{"e_tot_ha": -211.36043062862018, "converged": true, "nao": 248, "n_atoms": 12, "scf": "density fitting", "seconds": 25.0, "id": "B0206", "name": "butyronitrile", "tier": "A"}
+{"e_tot_ha": -211.3610817583525, "converged": true, "nao": 248, "n_atoms": 12, "scf": "density fitting", "seconds": 25.5, "id": "B0226", "name": "isobutyronitrile", "tier": "A"}
+{"e_tot_ha": -248.52686325898546, "converged": true, "nao": 251, "n_atoms": 12, "scf": "density fitting", "seconds": 27.6, "id": "B0252", "name": "propionamide", "tier": "A"}
+{"e_tot_ha": -380.655854432446, "converged": true, "nao": 288, "n_atoms": 12, "scf": "density fitting", "seconds": 31.7, "id": "B0378", "name": "bishydroxymethylperoxide", "tier": "A"}
+{"e_tot_ha": -306.477474924366, "converged": true, "nao": 282, "n_atoms": 12, "scf": "density fitting", "seconds": 29.6, "id": "B0417", "name": "methyl acrylate", "tier": "A"}
+{"e_tot_ha": -488.8864424825943, "converged": true, "nao": 344, "n_atoms": 12, "scf": "density fitting", "seconds": 42.7, "id": "B0675", "name": "1,1-Dinitroethane", "tier": "A"}
+{"e_tot_ha": -488.89463492376524, "converged": true, "nao": 344, "n_atoms": 12, "scf": "density fitting", "seconds": 38.5, "id": "B0679", "name": "1,2-Dinitroethane", "tier": "A"}
+{"e_tot_ha": -381.48020132999517, "converged": true, "nao": 338, "n_atoms": 12, "scf": "density fitting", "seconds": 37.4, "id": "B0813", "name": "benzoquinone", "tier": "A"}
+{"e_tot_ha": -430.7652182734987, "converged": true, "nao": 338, "n_atoms": 12, "scf": "density fitting", "seconds": 37.3, "id": "B0874", "name": "m-difluorobenzene", "tier": "A"}
+{"e_tot_ha": -418.66365542131865, "converged": true, "nao": 341, "n_atoms": 12, "scf": "density fitting", "seconds": 40.6, "id": "B0881", "name": "methylmaleic anhydride", "tier": "A"}
+{"e_tot_ha": -430.7589705980426, "converged": true, "nao": 338, "n_atoms": 12, "scf": "density fitting", "seconds": 39.9, "id": "B0886", "name": "o-difluorobenzene", "tier": "A"}
+{"e_tot_ha": -430.7639938592295, "converged": true, "nao": 338, "n_atoms": 12, "scf": "density fitting", "seconds": 34.8, "id": "B0889", "name": "p-difluorobenzene", "tier": "A"}
+{"e_tot_ha": -728.538930806883, "converged": true, "nao": 431, "n_atoms": 12, "scf": "density fitting", "seconds": 40.6, "id": "B1473", "name": "Pentatluorobenzene", "tier": "A"}
+{"e_tot_ha": -951.3291821510041, "converged": true, "nao": 468, "n_atoms": 12, "scf": "density fitting", "seconds": 45.6, "id": "B1544", "name": "perfluorocyclobutane", "tier": "A"}
+{"e_tot_ha": -195.22940157618598, "converged": true, "nao": 257, "n_atoms": 13, "scf": "density fitting", "seconds": 26.6, "id": "B0147", "name": "1,2-Dimethylcyclopropene", "tier": "A"}
+{"e_tot_ha": -195.25399341315622, "converged": true, "nao": 257, "n_atoms": 13, "scf": "density fitting", "seconds": 29.9, "id": "B0183", "name": "3-methylbuta-1,2-diene", "tier": "A"}
+{"e_tot_ha": -195.24883221501142, "converged": true, "nao": 257, "n_atoms": 13, "scf": "density fitting", "seconds": 27.3, "id": "B0198", "name": "bicyclo[2.1.0]pentane", "tier": "A"}
+{"e_tot_ha": -269.5451246700463, "converged": true, "nao": 263, "n_atoms": 13, "scf": "density fitting", "seconds": 30.4, "id": "B0215", "name": "dimethoxymethane", "tier": "A"}
+{"e_tot_ha": -232.43776058609453, "converged": true, "nao": 260, "n_atoms": 13, "scf": "density fitting", "seconds": 31.0, "id": "B0225", "name": "isobutyraldehyde", "tier": "A"}
+{"e_tot_ha": -195.25918103094503, "converged": true, "nao": 257, "n_atoms": 13, "scf": "density fitting", "seconds": 30.6, "id": "B0235", "name": "methylenecyclobutane", "tier": "A"}
+{"e_tot_ha": -195.25018959188594, "converged": true, "nao": 257, "n_atoms": 13, "scf": "density fitting", "seconds": 29.8, "id": "B0244", "name": "penta-1,2-diene", "tier": "A"}
+{"e_tot_ha": -195.26164515983174, "converged": true, "nao": 257, "n_atoms": 13, "scf": "density fitting", "seconds": 28.2, "id": "B0246", "name": "penta-1,4-diene", "tier": "A"}
+{"e_tot_ha": -195.25233984785535, "converged": true, "nao": 257, "n_atoms": 13, "scf": "density fitting", "seconds": 29.1, "id": "B0247", "name": "penta-2,3-diene", "tier": "A"}
+{"e_tot_ha": -269.56704790894935, "converged": true, "nao": 263, "n_atoms": 13, "scf": "density fitting", "seconds": 31.0, "id": "B0251", "name": "propane-1,3-diol", "tier": "A"}
+{"e_tot_ha": -195.23815468869284, "converged": true, "nao": 257, "n_atoms": 13, "scf": "density fitting", "seconds": 26.8, "id": "B0257", "name": "spiro[2.2]pentane", "tier": "A"}
+{"e_tot_ha": -323.65190120711486, "converged": true, "nao": 291, "n_atoms": 13, "scf": "density fitting", "seconds": 38.2, "id": "B0295", "name": "1-Nitropropane", "tier": "A"}
+{"e_tot_ha": -249.46159912717388, "converged": true, "nao": 285, "n_atoms": 13, "scf": "density fitting", "seconds": 32.4, "id": "B0300", "name": "1-methyl-1H-pyrrole", "tier": "A"}
+{"e_tot_ha": -323.6561076135629, "converged": true, "nao": 291, "n_atoms": 13, "scf": "density fitting", "seconds": 36.0, "id": "B0319", "name": "2-Nitropropane", "tier": "A"}
+{"e_tot_ha": -286.60182624506524, "converged": true, "nao": 288, "n_atoms": 13, "scf": "density fitting", "seconds": 35.0, "id": "B0331", "name": "2-methyl-4,5-dihydrooxazole", "tier": "A"}
+{"e_tot_ha": -323.7658381028968, "converged": true, "nao": 291, "n_atoms": 13, "scf": "density fitting", "seconds": 35.7, "id": "B0372", "name": "alanine", "tier": "A"}
+{"e_tot_ha": -323.7542498226702, "converged": true, "nao": 291, "n_atoms": 13, "scf": "density fitting", "seconds": 36.8, "id": "B0420", "name": "methylglycine", "tier": "A"}
+{"e_tot_ha": -381.7587674008338, "converged": true, "nao": 322, "n_atoms": 13, "scf": "density fitting", "seconds": 36.7, "id": "B0594", "name": "acetic anhydride", "tier": "A"}
+{"e_tot_ha": -344.5714232653084, "converged": true, "nao": 319, "n_atoms": 13, "scf": "density fitting", "seconds": 38.0, "id": "B0642", "name": "furfuryl alcohol", "tier": "A"}
+{"e_tot_ha": -307.4264966374774, "converged": true, "nao": 316, "n_atoms": 13, "scf": "density fitting", "seconds": 37.8, "id": "B0643", "name": "furylethylene", "tier": "A"}
+{"e_tot_ha": -803.7734191447089, "converged": true, "nao": 471, "n_atoms": 13, "scf": "density fitting", "seconds": 53.8, "id": "B1543", "name": "pentafluorophenol", "tier": "A"}
+{"e_tot_ha": -1055.4877852203203, "converged": true, "nao": 505, "n_atoms": 13, "scf": "density fitting", "seconds": 74.4, "id": "B1552", "name": "N,N,N',N',N'',N'',N''',N'''-octafluoromethanetetraamine", "tier": "A"}
+{"e_tot_ha": -212.53352461525145, "converged": true, "nao": 266, "n_atoms": 14, "scf": "density fitting", "seconds": 35.7, "id": "B0207", "name": "cyclobutanamine", "tier": "A"}
+{"e_tot_ha": -212.55160864148573, "converged": true, "nao": 266, "n_atoms": 14, "scf": "density fitting", "seconds": 36.3, "id": "B0254", "name": "pyrrolidine", "tier": "A"}
+{"e_tot_ha": -307.65843397978915, "converged": true, "nao": 300, "n_atoms": 14, "scf": "density fitting", "seconds": 38.4, "id": "B0292", "name": "1,4-dioxane", "tier": "A"}
+{"e_tot_ha": -307.66937798029704, "converged": true, "nao": 300, "n_atoms": 14, "scf": "density fitting", "seconds": 37.1, "id": "B0325", "name": "2-methyl-1,3-dioxolane", "tier": "A"}
+{"e_tot_ha": -233.387587618946, "converged": true, "nao": 294, "n_atoms": 14, "scf": "density fitting", "seconds": 41.0, "id": "B0387", "name": "cyclohexa-1,3-diene", "tier": "A"}
+{"e_tot_ha": -270.5287274052597, "converged": true, "nao": 297, "n_atoms": 14, "scf": "density fitting", "seconds": 39.5, "id": "B0395", "name": "dihydropyran", "tier": "A"}
+{"e_tot_ha": -287.58644620818774, "converged": true, "nao": 322, "n_atoms": 14, "scf": "density fitting", "seconds": 41.5, "id": "B0541", "name": "2-methylpyridine", "tier": "A"}
+{"e_tot_ha": -324.6795986766446, "converged": true, "nao": 325, "n_atoms": 14, "scf": "density fitting", "seconds": 46.3, "id": "B0559", "name": "3,5-dimethylisoxazole", "tier": "A"}
+{"e_tot_ha": -287.58499462917354, "converged": true, "nao": 322, "n_atoms": 14, "scf": "density fitting", "seconds": 42.9, "id": "B0581", "name": "4-methylpyridine", "tier": "A"}
+{"e_tot_ha": -398.85433090111087, "converged": true, "nao": 331, "n_atoms": 14, "scf": "density fitting", "seconds": 46.3, "id": "B0645", "name": "isopropyl nitrate", "tier": "A"}
+{"e_tot_ha": -398.8490286230025, "converged": true, "nao": 331, "n_atoms": 14, "scf": "density fitting", "seconds": 46.9, "id": "B0658", "name": "propyl nitrate", "tier": "A"}
+{"e_tot_ha": -382.7108202237202, "converged": true, "nao": 356, "n_atoms": 14, "scf": "density fitting", "seconds": 46.7, "id": "B0870", "name": "hydroquinone", "tier": "A"}
+{"e_tot_ha": -693.4141100969673, "converged": true, "nao": 452, "n_atoms": 14, "scf": "density fitting", "seconds": 72.9, "id": "B1441", "name": "1,1,1- Trinitroethane", "tier": "A"}
+{"e_tot_ha": -196.48136391151917, "converged": true, "nao": 275, "n_atoms": 15, "scf": "density fitting", "seconds": 40.2, "id": "B0146", "name": "1,1-dimethylcyclopropane", "tier": "A"}
+{"e_tot_ha": -233.621155728463, "converged": true, "nao": 278, "n_atoms": 15, "scf": "density fitting", "seconds": 37.6, "id": "B0156", "name": "1-methoxypropane", "tier": "A"}
+{"e_tot_ha": -233.62513444201895, "converged": true, "nao": 278, "n_atoms": 15, "scf": "density fitting", "seconds": 41.1, "id": "B0169", "name": "2-methoxypropane", "tier": "A"}
+{"e_tot_ha": -196.49062162469033, "converged": true, "nao": 275, "n_atoms": 15, "scf": "density fitting", "seconds": 39.3, "id": "B0172", "name": "2-methylbut-2-ene", "tier": "A"}
+{"e_tot_ha": -233.6368298317079, "converged": true, "nao": 278, "n_atoms": 15, "scf": "density fitting", "seconds": 40.6, "id": "B0174", "name": "2-methylpropan-1-ol", "tier": "A"}
+{"e_tot_ha": -196.48536496195072, "converged": true, "nao": 275, "n_atoms": 15, "scf": "density fitting", "seconds": 38.4, "id": "B0181", "name": "3-methylbut-1-ene", "tier": "A"}
+{"e_tot_ha": -196.48364482414806, "converged": true, "nao": 275, "n_atoms": 15, "scf": "density fitting", "seconds": 41.3, "id": "B0241", "name": "pent-1-ene", "tier": "A"}
+{"e_tot_ha": -233.6405996980968, "converged": true, "nao": 278, "n_atoms": 15, "scf": "density fitting", "seconds": 40.2, "id": "B0255", "name": "sec-butanol", "tier": "A"}
+{"e_tot_ha": -287.83174474486515, "converged": true, "nao": 306, "n_atoms": 15, "scf": "density fitting", "seconds": 46.2, "id": "B0382", "name": "butyramide", "tier": "A"}
+{"e_tot_ha": -250.66819517292933, "converged": true, "nao": 303, "n_atoms": 15, "scf": "density fitting", "seconds": 42.8, "id": "B0435", "name": "pivalonitrile", "tier": "A"}
+{"e_tot_ha": -345.79727522278233, "converged": true, "nao": 337, "n_atoms": 15, "scf": "density fitting", "seconds": 53.9, "id": "B0595", "name": "acetylacetone", "tier": "A"}
+{"e_tot_ha": -345.7882425576448, "converged": true, "nao": 337, "n_atoms": 15, "scf": "density fitting", "seconds": 45.8, "id": "B0647", "name": "methyl crotonate", "tier": "A"}
+{"e_tot_ha": -271.43090573908296, "converged": true, "nao": 331, "n_atoms": 15, "scf": "density fitting", "seconds": 42.1, "id": "B0664", "name": "tetracyclo[3.2.0.02,7.04,6]heptane", "tier": "A"}
+{"e_tot_ha": -370.8038468761404, "converged": true, "nao": 362, "n_atoms": 15, "scf": "density fitting", "seconds": 52.2, "id": "B0786", "name": "4-fluorotoluene", "tier": "A"}
+{"e_tot_ha": -528.2016511360807, "converged": true, "nao": 399, "n_atoms": 15, "scf": "density fitting", "seconds": 58.0, "id": "B0929", "name": "1,3-Dinitropropane", "tier": "A"}
+{"e_tot_ha": -528.1998899650578, "converged": true, "nao": 399, "n_atoms": 15, "scf": "density fitting", "seconds": 55.9, "id": "B0952", "name": "2,2-Dinitropropane", "tier": "A"}
+{"e_tot_ha": -420.793559130175, "converged": true, "nao": 393, "n_atoms": 15, "scf": "density fitting", "seconds": 70.3, "id": "B1110", "name": "tropolone", "tier": "A"}
+{"e_tot_ha": -569.3636514487198, "converged": true, "nao": 424, "n_atoms": 15, "scf": "density fitting", "seconds": 63.4, "id": "B1351", "name": "benzotrifluoride", "tier": "A"}
+{"e_tot_ha": -520.1190131698365, "converged": true, "nao": 424, "n_atoms": 15, "scf": "density fitting", "seconds": 63.8, "id": "B1417", "name": "p-Fluorobenzoic acid", "tier": "A"}
+{"e_tot_ha": -533.0098722102429, "converged": true, "nao": 452, "n_atoms": 15, "scf": "density fitting", "seconds": 63.1, "id": "B1500", "name": "phthalic anhydride", "tier": "A"}
+{"e_tot_ha": -668.6316830321974, "converged": true, "nao": 455, "n_atoms": 15, "scf": "density fitting", "seconds": 67.7, "id": "B1509", "name": "trifluoromethyl-3-fluorobenzene", "tier": "A"}
+{"e_tot_ha": -767.8484834309926, "converged": true, "nao": 486, "n_atoms": 15, "scf": "density fitting", "seconds": 66.0, "id": "B1522", "name": "2,3,4,5,6-pentafluorotoluene", "tier": "A"}
+{"e_tot_ha": -917.1465053584782, "converged": true, "nao": 548, "n_atoms": 15, "scf": "density fitting", "seconds": 85.4, "id": "B1565", "name": "pentafluorbenxoic acid", "tier": "A"}
+{"e_tot_ha": -213.75665902499867, "converged": true, "nao": 284, "n_atoms": 16, "scf": "density fitting", "seconds": 45.9, "id": "B0173", "name": "2-methylpropan-1-amine", "tier": "A"}
+{"e_tot_ha": -213.75450809137305, "converged": true, "nao": 284, "n_atoms": 16, "scf": "density fitting", "seconds": 44.3, "id": "B0202", "name": "butan-1-amine", "tier": "A"}
+{"e_tot_ha": -213.74773625365827, "converged": true, "nao": 284, "n_atoms": 16, "scf": "density fitting", "seconds": 44.4, "id": "B0214", "name": "diethylamine", "tier": "A"}
+{"e_tot_ha": -213.75856978919097, "converged": true, "nao": 284, "n_atoms": 16, "scf": "density fitting", "seconds": 47.0, "id": "B0256", "name": "sec-butylamine", "tier": "A"}
+{"e_tot_ha": -234.55373247318286, "converged": true, "nao": 312, "n_atoms": 16, "scf": "density fitting", "seconds": 41.4, "id": "B0265", "name": "1,1'-bi(cyclopropane)", "tier": "A"}
+{"e_tot_ha": -308.85379722699827, "converged": true, "nao": 318, "n_atoms": 16, "scf": "density fitting", "seconds": 49.2, "id": "B0270", "name": "1,1-dimethoxyethane", "tier": "A"}
+{"e_tot_ha": -234.57114936407277, "converged": true, "nao": 312, "n_atoms": 16, "scf": "density fitting", "seconds": 42.8, "id": "B0275", "name": "1,2- Dimethylcyclobutene", "tier": "A"}
+{"e_tot_ha": -308.8761005264748, "converged": true, "nao": 318, "n_atoms": 16, "scf": "density fitting", "seconds": 46.8, "id": "B0285", "name": "1,3-butanediol", "tier": "A"}
+{"e_tot_ha": -234.60286660467824, "converged": true, "nao": 312, "n_atoms": 16, "scf": "density fitting", "seconds": 48.3, "id": "B0303", "name": "1-methylcyclopent-1-ene", "tier": "A"}
+{"e_tot_ha": -234.57975688411392, "converged": true, "nao": 312, "n_atoms": 16, "scf": "density fitting", "seconds": 41.5, "id": "B0313", "name": "2,3-dimethyl-1,3-butadiene", "tier": "A"}
+{"e_tot_ha": -271.7191808946982, "converged": true, "nao": 315, "n_atoms": 16, "scf": "density fitting", "seconds": 53.0, "id": "B0318", "name": "2-(vinyloxy)propane", "tier": "A"}
+{"e_tot_ha": -308.7936939891209, "converged": true, "nao": 318, "n_atoms": 16, "scf": "density fitting", "seconds": 53.6, "id": "B0323", "name": "2-hydroperoxy-2-methylpropane", "tier": "A"}
+{"e_tot_ha": -234.55453511240603, "converged": true, "nao": 312, "n_atoms": 16, "scf": "density fitting", "seconds": 50.5, "id": "B0339", "name": "3,3-dimethylbut-1-yne", "tier": "A"}
+{"e_tot_ha": -271.71082667005936, "converged": true, "nao": 315, "n_atoms": 16, "scf": "density fitting", "seconds": 48.4, "id": "B0340", "name": "3,3-dimethyloxetane", "tier": "A"}
+{"e_tot_ha": -271.75283506984397, "converged": true, "nao": 315, "n_atoms": 16, "scf": "density fitting", "seconds": 47.1, "id": "B0346", "name": "3-methylbutan-2-one", "tier": "A"}
+{"e_tot_ha": -234.5988804020327, "converged": true, "nao": 312, "n_atoms": 16, "scf": "density fitting", "seconds": 49.0, "id": "B0347", "name": "3-methylcyclopent-1-ene", "tier": "A"}
+{"e_tot_ha": -234.59896206474997, "converged": true, "nao": 312, "n_atoms": 16, "scf": "density fitting", "seconds": 44.5, "id": "B0354", "name": "4-methylcyclopent-1-ene", "tier": "A"}
+{"e_tot_ha": -234.591064056916, "converged": true, "nao": 312, "n_atoms": 16, "scf": "density fitting", "seconds": 43.7, "id": "B0377", "name": "bicyclo[3.1.0]hexane", "tier": "A"}
+{"e_tot_ha": -308.86867028960603, "converged": true, "nao": 318, "n_atoms": 16, "scf": "density fitting", "seconds": 47.1, "id": "B0380", "name": "butane-1,4-diol", "tier": "A"}
+{"e_tot_ha": -271.7484887155497, "converged": true, "nao": 315, "n_atoms": 16, "scf": "density fitting", "seconds": 48.3, "id": "B0392", "name": "cyclopentanol", "tier": "A"}
+{"e_tot_ha": -234.59765996894222, "converged": true, "nao": 312, "n_atoms": 16, "scf": "density fitting", "seconds": 47.7, "id": "B0419", "name": "methylenecyclopentane", "tier": "A"}
+{"e_tot_ha": -271.7524005940704, "converged": true, "nao": 315, "n_atoms": 16, "scf": "density fitting", "seconds": 46.4, "id": "B0426", "name": "pentan-2-one", "tier": "A"}
+{"e_tot_ha": -267.9041585163905, "converged": true, "nao": 312, "n_atoms": 16, "scf": "density fitting", "seconds": 48.1, "id": "B0433", "name": "piperazine", "tier": "A"}
+{"e_tot_ha": -271.74164903769173, "converged": true, "nao": 315, "n_atoms": 16, "scf": "density fitting", "seconds": 48.6, "id": "B0446", "name": "tetrahydro-2H-pyran", "tier": "A"}
+{"e_tot_ha": -362.96147380092344, "converged": true, "nao": 346, "n_atoms": 16, "scf": "density fitting", "seconds": 54.3, "id": "B0524", "name": "2-Nitrobutane", "tier": "A"}
+{"e_tot_ha": -362.956384620891, "converged": true, "nao": 346, "n_atoms": 16, "scf": "density fitting", "seconds": 52.9, "id": "B0587", "name": "L-Nitrobutane", "tier": "A"}
+{"e_tot_ha": -342.92776255026723, "converged": true, "nao": 368, "n_atoms": 16, "scf": "density fitting", "seconds": 53.3, "id": "B0807", "name": "adiponitrile", "tier": "A"}
+{"e_tot_ha": -346.76563120052265, "converged": true, "nao": 371, "n_atoms": 16, "scf": "density fitting", "seconds": 51.4, "id": "B0814", "name": "benzyl alcohol", "tier": "A"}
+{"e_tot_ha": -309.4529065043101, "converged": true, "nao": 368, "n_atoms": 16, "scf": "density fitting", "seconds": 44.9, "id": "B0826", "name": "cubane", "tier": "A"}
+{"e_tot_ha": -346.7784225351026, "converged": true, "nao": 371, "n_atoms": 16, "scf": "density fitting", "seconds": 55.9, "id": "B0873", "name": "m-cresol", "tier": "A"}
+{"e_tot_ha": -346.7792021531366, "converged": true, "nao": 371, "n_atoms": 16, "scf": "density fitting", "seconds": 56.5, "id": "B0885", "name": "o-cresol", "tier": "A"}
+{"e_tot_ha": -346.7773455602584, "converged": true, "nao": 371, "n_atoms": 16, "scf": "density fitting", "seconds": 58.0, "id": "B0888", "name": "p-cresol", "tier": "A"}
+{"e_tot_ha": -342.91410438800517, "converged": true, "nao": 368, "n_atoms": 16, "scf": "density fitting", "seconds": 59.5, "id": "B0893", "name": "phenylhydrazine", "tier": "A"}
+{"e_tot_ha": -363.81204108429796, "converged": true, "nao": 396, "n_atoms": 16, "scf": "density fitting", "seconds": 67.1, "id": "B0950", "name": "1H-indole", "tier": "A"}
+{"e_tot_ha": -492.1505013099514, "converged": true, "nao": 430, "n_atoms": 16, "scf": "density fitting", "seconds": 72.4, "id": "B1316", "name": "4-nitroaniline", "tier": "A"}
+{"e_tot_ha": -492.1502495461666, "converged": true, "nao": 430, "n_atoms": 16, "scf": "density fitting", "seconds": 76.9, "id": "B1414", "name": "o-nitroaniline", "tier": "A"}
+{"e_tot_ha": -251.86745233654534, "converged": true, "nao": 321, "n_atoms": 17, "scf": "density fitting", "seconds": 54.3, "id": "B0391", "name": "cyclopentanamine", "tier": "A"}
+{"e_tot_ha": -251.8649029484552, "converged": true, "nao": 321, "n_atoms": 17, "scf": "density fitting", "seconds": 53.4, "id": "B0434", "name": "piperidine", "tier": "A"}
+{"e_tot_ha": -272.6885888445193, "converged": true, "nao": 349, "n_atoms": 17, "scf": "density fitting", "seconds": 60.3, "id": "B0463", "name": "1,3-cycloheptadiene", "tier": "A"}
+{"e_tot_ha": -347.02280413463524, "converged": true, "nao": 355, "n_atoms": 17, "scf": "density fitting", "seconds": 64.2, "id": "B0500", "name": "2,2-dimethylpropanoic acid", "tier": "A"}
+{"e_tot_ha": -346.9812097276313, "converged": true, "nao": 355, "n_atoms": 17, "scf": "density fitting", "seconds": 55.8, "id": "B0536", "name": "2-methyl-1,3-dioxan", "tier": "A"}
+{"e_tot_ha": -346.9785973198073, "converged": true, "nao": 355, "n_atoms": 17, "scf": "density fitting", "seconds": 57.0, "id": "B0579", "name": "4-methyl-1,3-dioxan", "tier": "A"}
+{"e_tot_ha": -309.8678688649956, "converged": true, "nao": 352, "n_atoms": 17, "scf": "density fitting", "seconds": 60.6, "id": "B0611", "name": "cyclohexanone", "tier": "A"}
+{"e_tot_ha": -384.09680664275845, "converged": true, "nao": 358, "n_atoms": 17, "scf": "density fitting", "seconds": 53.7, "id": "B0618", "name": "diethylene glycol", "tier": "A"}
+{"e_tot_ha": -347.0088939447381, "converged": true, "nao": 355, "n_atoms": 17, "scf": "density fitting", "seconds": 60.5, "id": "B0636", "name": "ethyl propanoate", "tier": "A"}
+{"e_tot_ha": -347.0140300133008, "converged": true, "nao": 355, "n_atoms": 17, "scf": "density fitting", "seconds": 59.9, "id": "B0644", "name": "isopropyl acetate", "tier": "A"}
+{"e_tot_ha": -346.9777528062205, "converged": true, "nao": 355, "n_atoms": 17, "scf": "density fitting", "seconds": 56.8, "id": "B0665", "name": "tetrahydrofurfuryl alcohol", "tier": "A"}
+{"e_tot_ha": -346.97026147484144, "converged": true, "nao": 355, "n_atoms": 17, "scf": "density fitting", "seconds": 59.2, "id": "B0666", "name": "tetramethylene formal", "tier": "A"}
+{"e_tot_ha": -326.8951478069195, "converged": true, "nao": 377, "n_atoms": 17, "scf": "density fitting", "seconds": 70.7, "id": "B0721", "name": "2,3-dimethylpyridine", "tier": "A"}
+{"e_tot_ha": -326.8957788949212, "converged": true, "nao": 377, "n_atoms": 17, "scf": "density fitting", "seconds": 62.0, "id": "B0733", "name": "2,4-dimethylpyridine", "tier": "A"}
+{"e_tot_ha": -326.89479760734224, "converged": true, "nao": 377, "n_atoms": 17, "scf": "density fitting", "seconds": 63.8, "id": "B0738", "name": "2,5-dimethylpyridine", "tier": "A"}
+{"e_tot_ha": -326.89710697121143, "converged": true, "nao": 377, "n_atoms": 17, "scf": "density fitting", "seconds": 63.1, "id": "B0739", "name": "2,6-dimethylpyridine", "tier": "A"}
+{"e_tot_ha": -363.98799113982824, "converged": true, "nao": 380, "n_atoms": 17, "scf": "density fitting", "seconds": 71.1, "id": "B0761", "name": "3,4,5-trimethylisoxazole", "tier": "A"}
+{"e_tot_ha": -326.89384474997786, "converged": true, "nao": 377, "n_atoms": 17, "scf": "density fitting", "seconds": 62.9, "id": "B0770", "name": "3,4-dimethylpyridine", "tier": "A"}
+{"e_tot_ha": -326.8920551903169, "converged": true, "nao": 377, "n_atoms": 17, "scf": "density fitting", "seconds": 61.9, "id": "B0773", "name": "3,5-dimethylpyridine", "tier": "A"}
+{"e_tot_ha": -360.1300116840103, "converged": true, "nao": 377, "n_atoms": 17, "scf": "density fitting", "seconds": 71.5, "id": "B0833", "name": "cyclopentyl azide", "tier": "A"}
+{"e_tot_ha": -459.185941862084, "converged": true, "nao": 414, "n_atoms": 17, "scf": "density fitting", "seconds": 75.2, "id": "B0923", "name": "1,1-dimethylsuccinic anhydride", "tier": "A"}
+{"e_tot_ha": -476.08638403100736, "converged": true, "nao": 439, "n_atoms": 17, "scf": "density fitting", "seconds": 84.3, "id": "B1214", "name": "2-Nitrotoluene", "tier": "A"}
+{"e_tot_ha": -732.7172755030974, "converged": true, "nao": 507, "n_atoms": 17, "scf": "density fitting", "seconds": 113.7, "id": "B1511", "name": "1,1,1-Trinitropropane", "tier": "A"}
+{"e_tot_ha": -272.93040187147915, "converged": true, "nao": 333, "n_atoms": 18, "scf": "density fitting", "seconds": 58.5, "id": "B0297", "name": "1-ethoxypropane", "tier": "A"}
+{"e_tot_ha": -272.92547077358995, "converged": true, "nao": 333, "n_atoms": 18, "scf": "density fitting", "seconds": 58.1, "id": "B0299", "name": "1-methoxybutane", "tier": "A"}
+{"e_tot_ha": -235.79473515120324, "converged": true, "nao": 330, "n_atoms": 18, "scf": "density fitting", "seconds": 57.9, "id": "B0315", "name": "2,3-dimethylbut-2-ene", "tier": "A"}
+{"e_tot_ha": -272.94014742857433, "converged": true, "nao": 333, "n_atoms": 18, "scf": "density fitting", "seconds": 60.5, "id": "B0326", "name": "2-methyl-1-butanol", "tier": "A"}
+{"e_tot_ha": -235.79334536786823, "converged": true, "nao": 330, "n_atoms": 18, "scf": "density fitting", "seconds": 62.0, "id": "B0327", "name": "2-methyl-1-pentene", "tier": "A"}
+{"e_tot_ha": -235.79449740657884, "converged": true, "nao": 330, "n_atoms": 18, "scf": "density fitting", "seconds": 63.0, "id": "B0329", "name": "2-methyl-2-pentene", "tier": "A"}
+{"e_tot_ha": -272.9495567361238, "converged": true, "nao": 333, "n_atoms": 18, "scf": "density fitting", "seconds": 63.1, "id": "B0332", "name": "2-methylbutan-2-ol", "tier": "A"}
+{"e_tot_ha": -269.11869553108016, "converged": true, "nao": 330, "n_atoms": 18, "scf": "density fitting", "seconds": 65.9, "id": "B0336", "name": "2-methylpropane-1,2-diamine", "tier": "A"}
+{"e_tot_ha": -235.7922487108816, "converged": true, "nao": 330, "n_atoms": 18, "scf": "density fitting", "seconds": 56.5, "id": "B0338", "name": "3,3-dimethyl-1-butene", "tier": "A"}
+{"e_tot_ha": -235.7899822980789, "converged": true, "nao": 330, "n_atoms": 18, "scf": "density fitting", "seconds": 62.9, "id": "B0342", "name": "3-methyl-1-pentene", "tier": "A"}
+{"e_tot_ha": -235.79388911818268, "converged": true, "nao": 330, "n_atoms": 18, "scf": "density fitting", "seconds": 62.3, "id": "B0343", "name": "3-methyl-trans-2-pentene", "tier": "A"}
+{"e_tot_ha": -272.9406002261744, "converged": true, "nao": 333, "n_atoms": 18, "scf": "density fitting", "seconds": 63.3, "id": "B0344", "name": "3-methylbutan-1-ol", "tier": "A"}
+{"e_tot_ha": -272.94549558943186, "converged": true, "nao": 333, "n_atoms": 18, "scf": "density fitting", "seconds": 63.1, "id": "B0345", "name": "3-methylbutan-2-ol", "tier": "A"}
+{"e_tot_ha": -235.79266563194477, "converged": true, "nao": 330, "n_atoms": 18, "scf": "density fitting", "seconds": 60.5, "id": "B0350", "name": "3-methylenepentane", "tier": "A"}
+{"e_tot_ha": -235.79356602566486, "converged": true, "nao": 330, "n_atoms": 18, "scf": "density fitting", "seconds": 54.7, "id": "B0353", "name": "4-methyl-trans-2-pentene", "tier": "A"}
+{"e_tot_ha": -235.7903541150893, "converged": true, "nao": 330, "n_atoms": 18, "scf": "density fitting", "seconds": 63.9, "id": "B0356", "name": "4-methylpent-1-ene", "tier": "A"}
+{"e_tot_ha": -235.78561470206085, "converged": true, "nao": 330, "n_atoms": 18, "scf": "density fitting", "seconds": 58.9, "id": "B0403", "name": "ethylcyclobutane", "tier": "A"}
+{"e_tot_ha": -235.78801602082405, "converged": true, "nao": 330, "n_atoms": 18, "scf": "density fitting", "seconds": 60.2, "id": "B0406", "name": "hex-1-ene", "tier": "A"}
+{"e_tot_ha": -272.9448849125115, "converged": true, "nao": 333, "n_atoms": 18, "scf": "density fitting", "seconds": 59.2, "id": "B0425", "name": "pentan-2-ol", "tier": "A"}
+{"e_tot_ha": -272.9444425897815, "converged": true, "nao": 333, "n_atoms": 18, "scf": "density fitting", "seconds": 60.2, "id": "B0427", "name": "pentan-3-ol", "tier": "A"}
+{"e_tot_ha": -235.79182999452354, "converged": true, "nao": 330, "n_atoms": 18, "scf": "density fitting", "seconds": 57.5, "id": "B0448", "name": "trans-2-hexene", "tier": "A"}
+{"e_tot_ha": -235.79130783532727, "converged": true, "nao": 330, "n_atoms": 18, "scf": "density fitting", "seconds": 53.0, "id": "B0449", "name": "trans-3-hexene", "tier": "A"}
+{"e_tot_ha": -327.13627485851885, "converged": true, "nao": 361, "n_atoms": 18, "scf": "density fitting", "seconds": 67.2, "id": "B0655", "name": "pentanamide", "tier": "A"}
+{"e_tot_ha": -422.25299786717125, "converged": true, "nao": 395, "n_atoms": 18, "scf": "density fitting", "seconds": 69.2, "id": "B0835", "name": "diethyl carbonate", "tier": "A"}
+{"e_tot_ha": -418.29243981493505, "converged": true, "nao": 392, "n_atoms": 18, "scf": "density fitting", "seconds": 81.7, "id": "B0837", "name": "diethylnitramine", "tier": "A"}
+{"e_tot_ha": -385.0970600173466, "converged": true, "nao": 392, "n_atoms": 18, "scf": "density fitting", "seconds": 70.3, "id": "B0856", "name": "ethyl crotonate", "tier": "A"}
+{"e_tot_ha": -459.3544674272651, "converged": true, "nao": 398, "n_atoms": 18, "scf": "density fitting", "seconds": 67.8, "id": "B0871", "name": "i-erythritol", "tier": "A"}
+{"e_tot_ha": -310.84243209206846, "converged": true, "nao": 386, "n_atoms": 18, "scf": "density fitting", "seconds": 58.5, "id": "B0875", "name": "m-xylene", "tier": "A"}
+{"e_tot_ha": -310.8421477761453, "converged": true, "nao": 386, "n_atoms": 18, "scf": "density fitting", "seconds": 56.8, "id": "B0890", "name": "p-xylene", "tier": "A"}
+{"e_tot_ha": -517.4863546066563, "converged": true, "nao": 423, "n_atoms": 18, "scf": "density fitting", "seconds": 92.2, "id": "B0945", "name": "1-N-fluoronitraminobutane", "tier": "A"}
+{"e_tot_ha": -567.4961582785413, "converged": true, "nao": 454, "n_atoms": 18, "scf": "density fitting", "seconds": 92.8, "id": "B1114", "name": "1,1-Dinitrobutane", "tier": "A"}
+{"e_tot_ha": -567.5115645714508, "converged": true, "nao": 454, "n_atoms": 18, "scf": "density fitting", "seconds": 83.7, "id": "B1127", "name": "1,4-Dinitrobutane", "tier": "A"}
+{"e_tot_ha": -460.1081639310793, "converged": true, "nao": 448, "n_atoms": 18, "scf": "density fitting", "seconds": 88.8, "id": "B1131", "name": "1,4-dioxatetralin", "tier": "A"}
+{"e_tot_ha": -460.10669090146916, "converged": true, "nao": 448, "n_atoms": 18, "scf": "density fitting", "seconds": 94.4, "id": "B1307", "name": "4-methoxybenzaldehyde", "tier": "A"}
+{"e_tot_ha": -460.13727130320115, "converged": true, "nao": 448, "n_atoms": 18, "scf": "density fitting", "seconds": 85.9, "id": "B1421", "name": "phenyl acetate", "tier": "A"}
+{"e_tot_ha": -477.1079803378261, "converged": true, "nao": 473, "n_atoms": 18, "scf": "density fitting", "seconds": 87.5, "id": "B1461", "name": "3-phenylisoxazole", "tier": "A"}
+{"e_tot_ha": -477.11002763311035, "converged": true, "nao": 473, "n_atoms": 18, "scf": "density fitting", "seconds": 87.5, "id": "B1467", "name": "5-phenylisoxazole", "tier": "A"}
+{"e_tot_ha": -477.17195540490513, "converged": true, "nao": 473, "n_atoms": 18, "scf": "density fitting", "seconds": 88.6, "id": "B1468", "name": "8-hydroxyquinoline", "tier": "A"}
+{"e_tot_ha": -535.1436349643584, "converged": true, "nao": 504, "n_atoms": 18, "scf": "density fitting", "seconds": 99.5, "id": "B1516", "name": "1,4-naphthoquinone", "tier": "A"}
+{"e_tot_ha": -609.4701674004191, "converged": true, "nao": 510, "n_atoms": 18, "scf": "density fitting", "seconds": 96.4, "id": "B1540", "name": "isophthalic acid", "tier": "A"}
+{"e_tot_ha": -609.4695361064125, "converged": true, "nao": 510, "n_atoms": 18, "scf": "density fitting", "seconds": 87.9, "id": "B1548", "name": "terephthalic acid", "tier": "A"}
+{"e_tot_ha": -1427.0482888889674, "converged": true, "nao": 702, "n_atoms": 18, "scf": "density fitting", "seconds": 128.7, "id": "B1582", "name": "perfluorocyclohexane", "tier": "A"}
+{"e_tot_ha": -273.90000952690303, "converged": true, "nao": 367, "n_atoms": 19, "scf": "density fitting", "seconds": 67.2, "id": "B0487", "name": "1-methyl-bicyclo[3.1.0]-hexane", "tier": "A"}
+{"e_tot_ha": -348.16560527854926, "converged": true, "nao": 373, "n_atoms": 19, "scf": "density fitting", "seconds": 70.2, "id": "B0494", "name": "2,2-dimethoxypropane", "tier": "A"}
+{"e_tot_ha": -311.0589661642784, "converged": true, "nao": 370, "n_atoms": 19, "scf": "density fitting", "seconds": 78.0, "id": "B0548", "name": "3,3-dimethyl-2-butanone", "tier": "A"}
+{"e_tot_ha": -273.92234749158246, "converged": true, "nao": 367, "n_atoms": 19, "scf": "density fitting", "seconds": 67.4, "id": "B0600", "name": "bicyclo[2.2.1]heptane", "tier": "A"}
+{"e_tot_ha": -273.8967320012874, "converged": true, "nao": 367, "n_atoms": 19, "scf": "density fitting", "seconds": 67.0, "id": "B0601", "name": "bicyclo[4,1,0]heptane", "tier": "A"}
+{"e_tot_ha": -311.01981794293494, "converged": true, "nao": 370, "n_atoms": 19, "scf": "density fitting", "seconds": 72.3, "id": "B0604", "name": "butyl vinyl ether", "tier": "A"}
+{"e_tot_ha": -273.90252763994505, "converged": true, "nao": 367, "n_atoms": 19, "scf": "density fitting", "seconds": 60.9, "id": "B0609", "name": "cycloheptene", "tier": "A"}
+{"e_tot_ha": -311.0626739092648, "converged": true, "nao": 370, "n_atoms": 19, "scf": "density fitting", "seconds": 68.6, "id": "B0610", "name": "cyclohexanol", "tier": "A"}
+{"e_tot_ha": -311.0578891407974, "converged": true, "nao": 370, "n_atoms": 19, "scf": "density fitting", "seconds": 69.6, "id": "B0634", "name": "ethyl isopropyl ketone", "tier": "A"}
+{"e_tot_ha": -311.0572966283127, "converged": true, "nao": 370, "n_atoms": 19, "scf": "density fitting", "seconds": 68.3, "id": "B0635", "name": "ethyl n-propyl ketone", "tier": "A"}
+{"e_tot_ha": -311.05695687853773, "converged": true, "nao": 370, "n_atoms": 19, "scf": "density fitting", "seconds": 68.3, "id": "B0648", "name": "methyl n-butyl ketone", "tier": "A"}
+{"e_tot_ha": -365.2415672223875, "converged": true, "nao": 398, "n_atoms": 19, "scf": "density fitting", "seconds": 81.9, "id": "B0853", "name": "epsilon-caprolactam", "tier": "A"}
+{"e_tot_ha": -402.3786659745677, "converged": true, "nao": 401, "n_atoms": 19, "scf": "density fitting", "seconds": 80.8, "id": "B0911", "name": "valine", "tier": "A"}
+{"e_tot_ha": -386.0852657111303, "converged": true, "nao": 426, "n_atoms": 19, "scf": "density fitting", "seconds": 93.0, "id": "B0972", "name": "2,3-xylenol", "tier": "A"}
+{"e_tot_ha": -386.08609366448985, "converged": true, "nao": 426, "n_atoms": 19, "scf": "density fitting", "seconds": 85.7, "id": "B0980", "name": "2,4-xylenol", "tier": "A"}
+{"e_tot_ha": -386.08687682811205, "converged": true, "nao": 426, "n_atoms": 19, "scf": "density fitting", "seconds": 83.7, "id": "B0985", "name": "2,5-xylenol", "tier": "A"}
+{"e_tot_ha": -386.0874635121714, "converged": true, "nao": 426, "n_atoms": 19, "scf": "density fitting", "seconds": 84.2, "id": "B0987", "name": "2,6-xylenol", "tier": "A"}
+{"e_tot_ha": -386.08600684242566, "converged": true, "nao": 426, "n_atoms": 19, "scf": "density fitting", "seconds": 86.1, "id": "B1007", "name": "3,4-xylenol", "tier": "A"}
+{"e_tot_ha": -386.086454040645, "converged": true, "nao": 426, "n_atoms": 19, "scf": "density fitting", "seconds": 84.7, "id": "B1013", "name": "3,5-xylenol", "tier": "A"}
+{"e_tot_ha": -386.0667248022226, "converged": true, "nao": 426, "n_atoms": 19, "scf": "density fitting", "seconds": 87.8, "id": "B1017", "name": "3-methoxy-1-methylbenzene", "tier": "A"}
+{"e_tot_ha": -423.1551204076211, "converged": true, "nao": 429, "n_atoms": 19, "scf": "density fitting", "seconds": 89.8, "id": "B1072", "name": "ethyl pent-2-ynoate", "tier": "A"}
+{"e_tot_ha": -423.16113951900735, "converged": true, "nao": 429, "n_atoms": 19, "scf": "density fitting", "seconds": 82.7, "id": "B1073", "name": "ethyl pent-3-ynoate", "tier": "A"}
+{"e_tot_ha": -423.1580542671577, "converged": true, "nao": 429, "n_atoms": 19, "scf": "density fitting", "seconds": 85.4, "id": "B1074", "name": "ethyl pent-4-ynoate", "tier": "A"}
+{"e_tot_ha": -386.08276212610514, "converged": true, "nao": 426, "n_atoms": 19, "scf": "density fitting", "seconds": 84.9, "id": "B1088", "name": "m-ethylphenol", "tier": "A"}
+{"e_tot_ha": -386.0831504983664, "converged": true, "nao": 426, "n_atoms": 19, "scf": "density fitting", "seconds": 86.2, "id": "B1096", "name": "o-ethylphenol", "tier": "A"}
+{"e_tot_ha": -386.08178663670174, "converged": true, "nao": 426, "n_atoms": 19, "scf": "density fitting", "seconds": 84.7, "id": "B1098", "name": "p-ethylphenol", "tier": "A"}
+{"e_tot_ha": -460.3670401492315, "converged": true, "nao": 432, "n_atoms": 19, "scf": "density fitting", "seconds": 87.1, "id": "B1103", "name": "propionic anhydride", "tier": "A"}
+{"e_tot_ha": -440.26419574047804, "converged": true, "nao": 454, "n_atoms": 19, "scf": "density fitting", "seconds": 86.2, "id": "B1343", "name": "acetanilide", "tier": "A"}
+{"e_tot_ha": -461.11128476077965, "converged": true, "nao": 482, "n_atoms": 19, "scf": "density fitting", "seconds": 95.9, "id": "B1443", "name": "1-Naphthol", "tier": "A"}
+{"e_tot_ha": -461.1136330532763, "converged": true, "nao": 482, "n_atoms": 19, "scf": "density fitting", "seconds": 97.9, "id": "B1452", "name": "2-Naphthol", "tier": "A"}
+{"e_tot_ha": -291.18146765490076, "converged": true, "nao": 376, "n_atoms": 20, "scf": "density fitting", "seconds": 76.2, "id": "B0612", "name": "cyclohexylamine", "tier": "A"}
+{"e_tot_ha": -311.98302299287343, "converged": true, "nao": 404, "n_atoms": 20, "scf": "density fitting", "seconds": 82.6, "id": "B0687", "name": "1,5-cyclooctadiene", "tier": "A"}
+{"e_tot_ha": -386.28243152713554, "converged": true, "nao": 410, "n_atoms": 20, "scf": "density fitting", "seconds": 82.8, "id": "B0745", "name": "2-methoxytetrahydropyran", "tier": "A"}
+{"e_tot_ha": -386.2853600842032, "converged": true, "nao": 410, "n_atoms": 20, "scf": "density fitting", "seconds": 84.0, "id": "B0783", "name": "4,5-dimethyl-1,3-dioxan", "tier": "A"}
+{"e_tot_ha": -386.2825243861852, "converged": true, "nao": 410, "n_atoms": 20, "scf": "density fitting", "seconds": 85.9, "id": "B0789", "name": "5,5-dimethyl-1,3-dioxan", "tier": "A"}
+{"e_tot_ha": -386.31284001258945, "converged": true, "nao": 410, "n_atoms": 20, "scf": "density fitting", "seconds": 82.5, "id": "B0820", "name": "butyl acetate", "tier": "A"}
+{"e_tot_ha": -386.29268513424057, "converged": true, "nao": 410, "n_atoms": 20, "scf": "density fitting", "seconds": 83.5, "id": "B0823", "name": "cis-2,4-dimethyl-1,3-dioxan", "tier": "A"}
+{"e_tot_ha": -349.16737803956624, "converged": true, "nao": 407, "n_atoms": 20, "scf": "density fitting", "seconds": 85.0, "id": "B0829", "name": "cycloheptanone", "tier": "A"}
+{"e_tot_ha": -386.32460088206903, "converged": true, "nao": 410, "n_atoms": 20, "scf": "density fitting", "seconds": 82.7, "id": "B0869", "name": "hexanoic acid", "tier": "A"}
+{"e_tot_ha": -386.31021576982243, "converged": true, "nao": 410, "n_atoms": 20, "scf": "density fitting", "seconds": 88.7, "id": "B0876", "name": "methyl 2-methylbutyrate", "tier": "A"}
+{"e_tot_ha": -386.31089661607916, "converged": true, "nao": 410, "n_atoms": 20, "scf": "density fitting", "seconds": 84.2, "id": "B0878", "name": "methyl isovalerate", "tier": "A"}
+{"e_tot_ha": -386.3090180018348, "converged": true, "nao": 410, "n_atoms": 20, "scf": "density fitting", "seconds": 84.7, "id": "B0879", "name": "methyl pentanoate", "tier": "A"}
+{"e_tot_ha": -386.27296697256355, "converged": true, "nao": 410, "n_atoms": 20, "scf": "density fitting", "seconds": 85.3, "id": "B0891", "name": "pentamethylene formal", "tier": "A"}
+{"e_tot_ha": -366.17945827568036, "converged": true, "nao": 432, "n_atoms": 20, "scf": "density fitting", "seconds": 92.2, "id": "B1036", "name": "N,N-dimethylaniline", "tier": "A"}
+{"e_tot_ha": -366.19307933471885, "converged": true, "nao": 432, "n_atoms": 20, "scf": "density fitting", "seconds": 89.7, "id": "B1039", "name": "N-ethylaniline", "tier": "A"}
+{"e_tot_ha": -399.44414807704146, "converged": true, "nao": 432, "n_atoms": 20, "scf": "density fitting", "seconds": 102.8, "id": "B1053", "name": "cyclohexyl azide", "tier": "A"}
+{"e_tot_ha": -498.4561812660364, "converged": true, "nao": 469, "n_atoms": 20, "scf": "density fitting", "seconds": 99.4, "id": "B1187", "name": "2,4,10-trioxaadamantane", "tier": "A"}
+{"e_tot_ha": -535.6390377703215, "converged": true, "nao": 472, "n_atoms": 20, "scf": "density fitting", "seconds": 102.6, "id": "B1346", "name": "adipic acid", "tier": "A"}
+{"e_tot_ha": -424.18958592126205, "converged": true, "nao": 463, "n_atoms": 20, "scf": "density fitting", "seconds": 97.5, "id": "B1354", "name": "benzyl methyl ketone", "tier": "A"}
+{"e_tot_ha": -535.5960941122919, "converged": true, "nao": 472, "n_atoms": 20, "scf": "density fitting", "seconds": 93.5, "id": "B1372", "name": "diethyl oxalate", "tier": "A"}
+{"e_tot_ha": -424.1912841100665, "converged": true, "nao": 463, "n_atoms": 20, "scf": "density fitting", "seconds": 100.4, "id": "B1378", "name": "ethyl phenyl ketone", "tier": "A"}
+{"e_tot_ha": -498.49271662075523, "converged": true, "nao": 469, "n_atoms": 20, "scf": "density fitting", "seconds": 99.2, "id": "B1439", "name": "trimethylsuccinic anhydride", "tier": "A"}
+{"e_tot_ha": -441.2341036128655, "converged": true, "nao": 488, "n_atoms": 20, "scf": "density fitting", "seconds": 103.5, "id": "B1448", "name": "1-naphthylamine", "tier": "A"}
+{"e_tot_ha": -275.1230516661897, "converged": true, "nao": 385, "n_atoms": 21, "scf": "density fitting", "seconds": 79.5, "id": "B0457", "name": "1,1-dimethylcyclopentane", "tier": "A"}
+{"e_tot_ha": -312.2433340199578, "converged": true, "nao": 388, "n_atoms": 21, "scf": "density fitting", "seconds": 77.2, "id": "B0486", "name": "1-hexanol", "tier": "A"}
+{"e_tot_ha": -275.09896799978003, "converged": true, "nao": 385, "n_atoms": 21, "scf": "density fitting", "seconds": 84.0, "id": "B0502", "name": "2,3,3-trimethyl-butene", "tier": "A"}
+{"e_tot_ha": -275.10012649253093, "converged": true, "nao": 385, "n_atoms": 21, "scf": "density fitting", "seconds": 84.8, "id": "B0516", "name": "2,4-dimethyl-1-pentene", "tier": "A"}
+{"e_tot_ha": -275.1007736787085, "converged": true, "nao": 385, "n_atoms": 21, "scf": "density fitting", "seconds": 85.8, "id": "B0517", "name": "2,4-dimethyl-2-pentene", "tier": "A"}
+{"e_tot_ha": -275.0970483751882, "converged": true, "nao": 385, "n_atoms": 21, "scf": "density fitting", "seconds": 83.9, "id": "B0568", "name": "3-methyl-2-ethyl-1-butene", "tier": "A"}
+{"e_tot_ha": -275.0978607439378, "converged": true, "nao": 385, "n_atoms": 21, "scf": "density fitting", "seconds": 81.4, "id": "B0569", "name": "3-methyl-trans-3-hexene", "tier": "A"}
+{"e_tot_ha": -275.0972430309999, "converged": true, "nao": 385, "n_atoms": 21, "scf": "density fitting", "seconds": 85.3, "id": "B0574", "name": "4,4-dimethyl-1-pentene", "tier": "A"}
+{"e_tot_ha": -275.0937576147538, "converged": true, "nao": 385, "n_atoms": 21, "scf": "density fitting", "seconds": 83.5, "id": "B0577", "name": "4,4-dimethyl-cis-2-pentene", "tier": "A"}
+{"e_tot_ha": -275.09437887876345, "converged": true, "nao": 385, "n_atoms": 21, "scf": "density fitting", "seconds": 84.7, "id": "B0583", "name": "5-methyl-1-hexene", "tier": "A"}
+{"e_tot_ha": -275.1223916088472, "converged": true, "nao": 385, "n_atoms": 21, "scf": "density fitting", "seconds": 75.3, "id": "B0607", "name": "cis-1,3-dimethylcyclopentane", "tier": "A"}
+{"e_tot_ha": -312.2429280509448, "converged": true, "nao": 388, "n_atoms": 21, "scf": "density fitting", "seconds": 86.0, "id": "B0620", "name": "diisopropyl ether", "tier": "A"}
+{"e_tot_ha": -312.2348919714355, "converged": true, "nao": 388, "n_atoms": 21, "scf": "density fitting", "seconds": 80.7, "id": "B0628", "name": "dipropyl ether", "tier": "A"}
+{"e_tot_ha": -275.1197368431319, "converged": true, "nao": 385, "n_atoms": 21, "scf": "density fitting", "seconds": 78.2, "id": "B0639", "name": "ethylcyclopentane", "tier": "A"}
+{"e_tot_ha": -275.1300856540598, "converged": true, "nao": 385, "n_atoms": 21, "scf": "density fitting", "seconds": 79.5, "id": "B0649", "name": "methylcyclohexane", "tier": "A"}
+{"e_tot_ha": -366.43519323421526, "converged": true, "nao": 416, "n_atoms": 21, "scf": "density fitting", "seconds": 90.9, "id": "B0801", "name": "N-butylacetamide", "tier": "A"}
+{"e_tot_ha": -329.26840370878995, "converged": true, "nao": 413, "n_atoms": 21, "scf": "density fitting", "seconds": 90.8, "id": "B0896", "name": "quinuclidine", "tier": "A"}
+{"e_tot_ha": -350.1445881713017, "converged": true, "nao": 441, "n_atoms": 21, "scf": "density fitting", "seconds": 86.4, "id": "B1051", "name": "cumene", "tier": "A"}
+{"e_tot_ha": -424.39565783920796, "converged": true, "nao": 447, "n_atoms": 21, "scf": "density fitting", "seconds": 91.8, "id": "B1078", "name": "ethyl-4-pentenoate", "tier": "A"}
+{"e_tot_ha": -424.4008232714329, "converged": true, "nao": 447, "n_atoms": 21, "scf": "density fitting", "seconds": 97.6, "id": "B1080", "name": "ethyl-trans-2-pentenoate", "tier": "A"}
+{"e_tot_ha": -424.3982754118553, "converged": true, "nao": 447, "n_atoms": 21, "scf": "density fitting", "seconds": 87.6, "id": "B1081", "name": "ethyl-trans-3-pentenoate", "tier": "A"}
+{"e_tot_ha": -424.4069110204444, "converged": true, "nao": 447, "n_atoms": 21, "scf": "density fitting", "seconds": 105.2, "id": "B1085", "name": "isopropyl crotonate", "tier": "A"}
+{"e_tot_ha": -424.40139346900867, "converged": true, "nao": 447, "n_atoms": 21, "scf": "density fitting", "seconds": 96.7, "id": "B1094", "name": "n-propyl crotonate", "tier": "A"}
+{"e_tot_ha": -461.54141460705137, "converged": true, "nao": 450, "n_atoms": 21, "scf": "density fitting", "seconds": 82.0, "id": "B1099", "name": "paraldehyde", "tier": "A"}
+{"e_tot_ha": -498.65183925441534, "converged": true, "nao": 453, "n_atoms": 21, "scf": "density fitting", "seconds": 96.6, "id": "B1100", "name": "pentaertythritol", "tier": "A"}
+{"e_tot_ha": -499.4072691995665, "converged": true, "nao": 503, "n_atoms": 21, "scf": "density fitting", "seconds": 123.7, "id": "B1450", "name": "2,3-benzo-1,4-dioxacycloheptene", "tier": "A"}
+{"e_tot_ha": -516.4219897417886, "converged": true, "nao": 528, "n_atoms": 21, "scf": "density fitting", "seconds": 109.9, "id": "B1528", "name": "3-phenyl-5-methyl-isoxazole", "tier": "A"}
+{"e_tot_ha": -885.1755485659917, "converged": true, "nao": 655, "n_atoms": 21, "scf": "density fitting", "seconds": 172.6, "id": "B1575", "name": "2,4,6-Trinitrotoluene", "tier": "A"}
+{"e_tot_ha": -1664.8961760043098, "converged": true, "nao": 819, "n_atoms": 21, "scf": "density fitting", "seconds": 203.1, "id": "B1585", "name": "tetradecafluoromethylcyclohexane", "tier": "A"}
+{"e_tot_ha": -292.35590850606053, "converged": true, "nao": 394, "n_atoms": 22, "scf": "density fitting", "seconds": 86.3, "id": "B0615", "name": "di-propylamine", "tier": "A"}
+{"e_tot_ha": -313.21770810571144, "converged": true, "nao": 422, "n_atoms": 22, "scf": "density fitting", "seconds": 90.9, "id": "B0690", "name": "1-ethylcyclohexene", "tier": "A"}
+{"e_tot_ha": -313.2058675680887, "converged": true, "nao": 422, "n_atoms": 22, "scf": "density fitting", "seconds": 92.5, "id": "B0693", "name": "1-methylbicyclo[4.1.0]heptane", "tier": "A"}
+{"e_tot_ha": -350.3631150804549, "converged": true, "nao": 425, "n_atoms": 22, "scf": "density fitting", "seconds": 86.7, "id": "B0730", "name": "2,4-dimethyl-3-pentanone", "tier": "A"}
+{"e_tot_ha": -387.4721238035762, "converged": true, "nao": 428, "n_atoms": 22, "scf": "density fitting", "seconds": 93.7, "id": "B0806", "name": "acetal", "tier": "A"}
+{"e_tot_ha": -346.4823453764636, "converged": true, "nao": 422, "n_atoms": 22, "scf": "density fitting", "seconds": 95.7, "id": "B0809", "name": "azo-n-Propane", "tier": "A"}
+{"e_tot_ha": -313.2344820441097, "converged": true, "nao": 422, "n_atoms": 22, "scf": "density fitting", "seconds": 85.6, "id": "B0816", "name": "bicyclo[2.2.2]octane", "tier": "A"}
+{"e_tot_ha": -313.20682761418277, "converged": true, "nao": 422, "n_atoms": 22, "scf": "density fitting", "seconds": 85.7, "id": "B0818", "name": "bicyclo[4,2,0]octane", "tier": "A"}
+{"e_tot_ha": -313.20155990532857, "converged": true, "nao": 422, "n_atoms": 22, "scf": "density fitting", "seconds": 88.0, "id": "B0819", "name": "bicyclo[5,1,0]octane", "tier": "A"}
+{"e_tot_ha": -313.20439474872717, "converged": true, "nao": 422, "n_atoms": 22, "scf": "density fitting", "seconds": 94.3, "id": "B0827", "name": "cyclo-octene", "tier": "A"}
+{"e_tot_ha": -350.34959908547427, "converged": true, "nao": 425, "n_atoms": 22, "scf": "density fitting", "seconds": 83.8, "id": "B0866", "name": "heptanal", "tier": "A"}
+{"e_tot_ha": -441.6814691472345, "converged": true, "nao": 456, "n_atoms": 22, "scf": "density fitting", "seconds": 107.5, "id": "B1087", "name": "leucine", "tier": "A"}
+{"e_tot_ha": -454.8259017779652, "converged": true, "nao": 478, "n_atoms": 22, "scf": "density fitting", "seconds": 117.7, "id": "B1122", "name": "1,3,5,7-tetraazaadamantane", "tier": "A"}
+{"e_tot_ha": -661.8149593597471, "converged": true, "nao": 596, "n_atoms": 22, "scf": "density fitting", "seconds": 142.0, "id": "B1561", "name": "2,2'-difluorobiphenyl", "tier": "A"}
+{"e_tot_ha": -661.8177277052368, "converged": true, "nao": 596, "n_atoms": 22, "scf": "density fitting", "seconds": 130.3, "id": "B1562", "name": "4,4'-difluorobiphenyl", "tier": "A"}
+{"e_tot_ha": -276.3165824442792, "converged": true, "nao": 403, "n_atoms": 23, "scf": "density fitting", "seconds": 92.0, "id": "B0491", "name": "2,2,3-trimethylbutane", "tier": "A"}
+{"e_tot_ha": -276.3176543525123, "converged": true, "nao": 403, "n_atoms": 23, "scf": "density fitting", "seconds": 88.9, "id": "B0499", "name": "2,2-dimethylpentane", "tier": "A"}
+{"e_tot_ha": -276.3171368917243, "converged": true, "nao": 403, "n_atoms": 23, "scf": "density fitting", "seconds": 88.9, "id": "B0519", "name": "2,4-dimethylpentane", "tier": "A"}
+{"e_tot_ha": -276.31533131164605, "converged": true, "nao": 403, "n_atoms": 23, "scf": "density fitting", "seconds": 87.1, "id": "B0538", "name": "2-methylhexane", "tier": "A"}
+{"e_tot_ha": -276.3165369716375, "converged": true, "nao": 403, "n_atoms": 23, "scf": "density fitting", "seconds": 91.1, "id": "B0552", "name": "3,3-dimethylpentane", "tier": "A"}

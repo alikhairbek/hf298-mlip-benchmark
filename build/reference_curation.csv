@@ -1,0 +1,52 @@
+id,action,value_kJ,unc_kJ,category,basis,source
+B0831,replace,-74.88,,i: independent measurement,"gas-phase value from combustion calorimetry, -74.88 kJ/mol; the compiled handbook value is -194 kJ/mol","Kozyro, Kabo et al., J. Chem. Thermodyn. 1992, 24, 883, as listed in the NIST Chemistry WebBook"
+B1083,replace,-1151.7,4.4,i: independent measurement and high-level theory,"measured -1151.7 kJ/mol (reaction calorimetry); evaluated experimental value -1151.8 +/- 4.4 and coupled-cluster value -1150.6 kJ/mol; the compiled handbook value is -1080 kJ/mol","Papina, Kolesov et al., Russ. J. Phys. Chem. 1987, 61, 1168, as listed in the NIST Chemistry WebBook; Paulechka and Kazakov, J. Chem. Eng. Data 2019, 64, 4863"
+B0915,replace,-1406.1,8.1,i: independent measurement and high-level theory,"experimental value -1406.1 +/- 8.1 kJ/mol and coupled-cluster value -1409.2 kJ/mol; the compiled handbook value is -1299.4 kJ/mol","Paulechka and Kazakov, J. Chem. Eng. Data 2019, 64, 4863"
+B0724,replace,43.9,3.0,i: independent measurement,"enthalpy of combustion of the liquid -3602 +/- 3 kJ/mol gives an enthalpy of formation of the liquid of -10.1 kJ/mol; with the enthalpy of vaporisation 54.0 +/- 0.4 kJ/mol the gas-phase value is +43.9 kJ/mol; the compiled value is -17.7 kJ/mol","Jackson, Hung et al. 1971, as listed in the NIST Chemistry WebBook"
+B0266,exclude,,,i: documentary evidence (value of another species),"the compiled value, -697 kJ/mol, is the enthalpy of formation of trifluoromethane (ATcT TN 1.228: -696.21 +/- 0.40 kJ/mol); for 1,1,1,2-tetrafluoroethane no measured value exists, the evaluated estimate from reaction enthalpies is -214.1 +/- 2 kcal/mol","Chen, Rodgers, Chao, Wilhoit and Zwolinski, J. Phys. Chem. Ref. Data 1975, 4, 441; ATcT TN 1.228"
+B0136,exclude,,,i: documentary evidence (value of another species),"the compiled value, -70.26 kJ/mol, is the enthalpy of formation of propylamine (-70.17 +/- 0.54 and -69.9 +/- 0.8 kJ/mol); the NIST Chemistry WebBook holds no thermochemical data for 2-methylaziridine","NIST Chemistry WebBook (propylamine: Smith and Good 1967; Scott 1971)"
+B0274,exclude,,,i: documentary evidence (not a measurement),"the only gas-phase value in the NIST Chemistry WebBook, 7.1 kcal/mol, carries the method code Semi (semi-empirical calculation)","Stewart, J. Mol. Model. 2004, 10, 6, as listed in the NIST Chemistry WebBook"
+B0164,exclude,,,i: independent measurement (reaction calorimetry),"the enthalpy of hydrogenation to tetrahydrofuran, -117.1 +/- 1.3 kJ/mol (in hexane), places the gas-phase value about 40 kJ/mol above the compiled handbook value of -108.8 kJ/mol; no gas-phase enthalpy of formation is listed","Allinger, Glaser et al. 1981, as listed in the NIST Chemistry WebBook"
+B1584,keep,,,confirmed: independent measurements agree with the compilation,"enthalpy of formation of the solid -538.5 +/- 0.8 kJ/mol and enthalpy of sublimation 150.4 +/- 1.3 kJ/mol give -388.1 kJ/mol for the gas (compiled: -386.8 kJ/mol); the deviation is an error of the models","Ornellas, Carpenter et al. 1966; Cundall, Palmer et al. 1978, as listed in the NIST Chemistry WebBook"
+B1194,keep,,,ii: additivity only,"the compiled value lies above that of pyridine N-oxide in the same source although three methyl groups were added",this work
+B0692,keep,,,ii: additivity only,"alcohol-to-hydroperoxide increment applied to 1-hexanol; the NIST Chemistry WebBook lists no gas-phase value",this work
+B1539,keep,,,ii: additivity only,"the only measurement (Hamilton and Witt 1971, -382 kJ/mol) is the source of the compiled value; additivity from benzamide gives about -285 kJ/mol",this work
+B0378,keep,,,ii: additivity only,"the only measurement (Jenkins and Style 1953, -571.7 +/- 6.7 kJ/mol) is the source of the compiled value; group additivity gives about -494 kJ/mol",this work
+B1546,keep,,,ii: additivity only,"same additivity argument as for isophthalamide; the NIST Chemistry WebBook lists no thermochemical data",this work
+B0962,keep,,,ii: additivity only,"ether group additivity",this work
+B1310,keep,,,ii: additivity only,"the handbook gives -107.0 and -81.6 kcal/mol for two C9H20O isomers (this entry and B1311) that additivity places within 2 kcal/mol of each other",this work
+B1311,keep,,,ii: additivity only,"see B1310",this work
+B0374,keep,,,ii: additivity only,"the only measurement (Hall and Baldt 1971, 304.5 kJ/mol) is the source of the compiled value; bicyclobutane plus a nitrile increment gives about 347 kJ/mol",this work
+B0824,keep,,,ii: additivity only,"cyclohexanol plus a methyl increment; the NIST Chemistry WebBook lists no gas-phase value",this work
+B1577,keep,,,iii: unresolved,"no independent value located; highly fluorinated cycloalkane",this work
+B1570,keep,,,iii: unresolved,"the only measurement (Krech, Price and Sapiano 1973, -1269.4 +/- 7.8 kJ/mol) is the source of the compiled value",this work
+B1582,keep,,,iii: unresolved,"the only measurement (Price and Sapiano 1979, -2370.4 +/- 8.4 kJ/mol) is the source of the compiled value",this work
+B1221,keep,,,iii: unresolved,"energetic-materials literature only",this work
+B0834,keep,,,iii: unresolved,"a calorimetric value (-540.7 kJ/mol, Vilcu et al. 1975) is close to the compiled one; group additivity and the models disagree with it and with each other",this work
+B0148,keep,,,iii: unresolved,"handbook value; the NIST Chemistry WebBook lists no thermochemical data",this work
+B1113,keep,,,iii: unresolved,"handbook value; no independent value located",this work
+B1583,keep,,,iii: unresolved,"energetic-materials literature only",this work
+B0762,keep,,,iii: unresolved,"the only measurement (-515 +/- 17 kJ/mol) is the source of the compiled value",this work
+B0603,keep,,,iii: unresolved,"handbook value; the NIST Chemistry WebBook lists no gas-phase value",this work
+B0381,keep,,,iii: unresolved,"the handbook gives the same value (40 kJ/mol) for butyl and sec-butyl isocyanide; the NIST Chemistry WebBook lists no thermochemical data",this work
+B0443,keep,,,iii: unresolved,"see B0381",this work
+B1054,keep,,,iii: unresolved,"handbook value; no independent value located",this work
+B1576,keep,,,iii: unresolved,"energetic-materials literature only",this work
+B1571,keep,,,iii: unresolved,"energetic-materials literature only",this work
+B1554,keep,,,iii: unresolved,"energetic-materials literature only",this work
+B0465,keep,,,iii: unresolved,"handbook value; no independent value located",this work
+B0369,keep,,,iii: unresolved,"the name does not distinguish 1- and 2-nitroethanol; the NIST Chemistry WebBook lists no gas-phase value",this work
+B1072,keep,,,iii: unresolved,"the only measurement (Schjanberg 1938, -250 +/- 3 kJ/mol) is the source of the compiled value",this work
+B1459,keep,,,iii: unresolved,"single value; no independent value located",this work
+B0537,keep,,,iii: unresolved,"single value; no independent value located",this work
+B1524,keep,,,iii: unresolved,"the gas-phase value rests on one combustion measurement of the liquid (Baker and Tweed 1941, -267 +/- 3 kJ/mol)",this work
+B1053,keep,,,iii: unresolved,"gas-phase value from a 1954 combustion measurement of the liquid and an estimated enthalpy of vaporisation",this work
+B0306,keep,,,iii: unresolved,"handbook value; no independent value located",this work
+B0582,exclude,,,structure-value mismatch,"the compiled SMILES is a non-aromatic tautomer of 4-pyridone",this work
+B0925,exclude,,,structure-value mismatch,"the value is that of 2,1,3-benzoxadiazole (benzofurazan); the compiled SMILES is the 1,2,3-isomer",this work
+B0849,exclude,,,structure-value mismatch,"the compiled SMILES is an O-methyl oxime, not dimethylglyoxime (duplicate of B0710)",this work
+B1345,exclude,,,structure-value mismatch,"the compiled SMILES is 7H-adenine; the gas-phase species is the 9H tautomer",this work
+B0646,exclude,,,structure-value mismatch,"the compiled SMILES is propyl acetate; name and value are those of isopropyl acetate",this work
+B1480,exclude,,,structure-value mismatch,"the compiled SMILES places the hydroperoxide group on the ring",this work
+B0900,exclude,,,ambiguous structure,"which tetramethyldiazetidine isomer was measured is not stated",this work
+B1109,exclude,,,ambiguous structure,"the stereo descriptor of the bicyclic ketone is inconsistent with the measured isomer",this work

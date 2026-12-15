@@ -1,0 +1,22 @@
+{
+ "xc": "wb97m-v",
+ "basis": "def2-tzvpd",
+ "auxbasis": "def2-universal-jkfit (PySCF default for def2)",
+ "scf_grid": [
+  50,
+  194
+ ],
+ "fine_grid": [
+  99,
+  590
+ ],
+ "nlc_grid": [
+  50,
+  194
+ ],
+ "nlc": "VV10 evaluated once on the converged density (SG-1 pruned grid)",
+ "conv_tol": 1e-09,
+ "pyscf": "2.15.1",
+ "script": "dft_single_point_cpu.py",
+ "note": "CPU two-grid scheme for the eight ATcT-tier molecules that the GPU run did not reach; agrees with the GPU values (self-consistent VV10, (99,590) grid) to within 0.004 kcal/mol on 34 common systems"
+}
