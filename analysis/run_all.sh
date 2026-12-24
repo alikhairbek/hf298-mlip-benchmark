@@ -13,4 +13,5 @@ python3 analysis_dft.py          # wB97M-V/def2-TZVPD against UMA-m and ATcT
 python3 make_tables.py           # Tables 1-6 and S-tables                                    -> output/tables/
 python3 make_figures.py          # Figures 1-7 (PNG 600 dpi + PDF)                            -> output/figures/
 python3 make_toc.py              # table-of-contents graphic
+python3 geometry_audit.py        # constitution and configuration of every converged structure  -> Tables S27 and S28
 echo "done: tables in analysis/output/tables/, figures in analysis/output/figures/"
