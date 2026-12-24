@@ -1,4 +1,4 @@
-# hf298_benchmark.csv (benchmark version 1.2)
+# hf298_benchmark.csv (benchmark version 1.2.1)
 
 One row per molecule of the compilation of Bains et al. (2022) that is closed-shell, neutral, in the gas phase and contains only H, C, N, O and F (1589 rows; 1567 with `evaluate = True`).
 
@@ -32,4 +32,21 @@ The spread columns measure the concordance of tabulations; they are not uncertai
 
 Values are in kcal/mol unless the column name ends in `_kJ` (kJ/mol). 1 kcal = 4.184 kJ.
 
-Entries not evaluated (22): four elemental reference states, one multi-fragment entry, four tier-X entries, one entry without runs of the potentials, eight entries whose structure and value do not correspond or whose structure is ambiguous, and four entries whose compiled value is shown to be wrong by independent or documentary evidence and for which no measured value exists (`exclude_reason`, `curation_*`).
+Entries not evaluated (22): four elemental reference states, one multi-fragment entry, four tier-X entries, one entry with an ATcT value that was not computed ((Z)-diazene, B0006: its two compiled values are discordant, so that it was in tier X when the potentials were run), eight entries whose structure and value do not correspond or whose structure is ambiguous, and four entries whose compiled value is shown to be wrong by independent or documentary evidence and for which no measured value exists (`exclude_reason`, `curation_*`).
+
+## Notes on individual structures (release 1.2.1)
+
+The runs of the potentials were made with the SMILES strings of `legacy/benchmark_v1.1_as_run.csv`. An audit of all converged
+structures (`analysis/geometry_audit.py`) found two strings of the compilation that do not define the configuration:
+
+* **B0970, 2,3-dimethylbicyclo[2.2.1]heptane.** The compiled string, `CC1C(C)[C@H]2CC[C@H]1C2`, carries bridgehead descriptors that
+  cannot be realised in this ring system (RDKit embeds it only without enforcing them) and leaves the positions of the methyl groups
+  open. All ten methods converged to the trans isomer (one methyl group exo, one endo), which has the lowest MMFF94 energy of the
+  three diastereomers. From release 1.2.1 on `smiles` gives this isomer; `smiles_original` keeps the compiled string. `stereo_assumed`
+  is unchanged (False): the column marks the entries whose configuration was assigned by the enumeration of `build/build_benchmark.py`.
+* **B0055, formimidic acid.** The string `N=CO` leaves the configuration of the C=N–H group open, and SMILES can fix it only with an
+  explicit hydrogen atom (`[H]/N=C/O`), which programs that count the neighbours of an atom treat differently; `smiles` is therefore
+  unchanged. The benchmark structure is the E isomer, the conformer of lowest enthalpy in ATcT TN 1.228 (state label anti-syn); the
+  reference value is that of the equilibrium mixture. Start a calculation from `[H]/N=C/O`: the conformer generator of RDKit returns
+  the E or the Z isomer for `N=CO`, depending on the release. Nine of the ten runs of the paper hold the E isomer; the run of
+  Egret-1 holds the Z isomer.

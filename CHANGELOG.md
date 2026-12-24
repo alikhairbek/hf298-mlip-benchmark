@@ -1,5 +1,44 @@
 # Changelog
 
+## Release 1.2.1 (second revision of the manuscript, December 2026)
+
+No reference value, no tier and no member of the evaluation set changes, and every table and figure of the paper is reproduced
+unchanged. Every table file and every figure (PNG, TIFF) written by `analysis/run_all.sh` is identical to that of release 1.2, except
+for the text cells named below.
+
+### Audit of the converged structures (new)
+
+* `analysis/geometry_audit.py` compares every stored structure of the ten methods (15 640) and the 116 structures optimised with
+  ωB97M-V/def2-TZVPD with the benchmark structure: constitution (ratio of every interatomic distance to the sum of the covalent
+  radii; elongated bond above 1.30, new contact below 1.15) and configuration (double bonds and stereocentres perceived from the
+  coordinates with RDKit). Output: `analysis/output/eval/geometry_audit_per_structure.csv`, `geometry_audit_flagged.csv`, and
+  `analysis/output/tables/tableS27_geometry_audit.csv`, `tableS28_geometry_flagged.csv` (Tables S27 and S28 of the paper).
+* Result: UMA, AIMNet2, MACE-OFF23, Egret-1, Egret-1e and the functional retain the constitution of every structure that enters the
+  statistics and every configuration that a SMILES string specifies. ANI-2x: 27 structures with an elongated bond (21 of them of
+  compounds with an N–F bond), (E)-azoxybenzene converted into the Z isomer, linear difluorodiazene. ANI-1ccx: dissociated ozone,
+  (E)-azoxybenzene converted into the Z isomer. GFN2-xTB: two structures with an elongated bond. All these records remain in the
+  statistics; u95 without them: ANI-2x 21.84 (all: 28.91), ANI-1ccx 8.70 (9.29), GFN2-xTB 23.74 (23.98) kcal/mol.
+* Two SMILES strings of the compilation do not define the configuration (see `benchmark_README.md`):
+  2,3-dimethylbicyclo[2.2.1]heptane (B0970; all ten methods converged to the trans isomer) and formimidic acid (B0055; nine methods
+  converged to the E isomer, Egret-1 to the Z isomer; without this record u95 of Egret-1 on the ATcT tier is 8.49 instead of 8.47 kcal/mol).
+
+### Benchmark file 1.2.1 (`build/patch_v1_2_1.py`)
+
+* B0970, 2,3-dimethylbicyclo[2.2.1]heptane: `smiles` now describes the trans isomer (`C[C@@H]1[C@@H]2CC[C@@H](C2)[C@H]1C`); the
+  compiled string (kept in `smiles_original`) carries bridgehead descriptors that cannot be realised.
+* B0006, (Z)-diazene: `exclude_reason` states that the molecule was not computed, with the two discordant compiled values
+  (150.6 and 221.67 kJ/mol) and the ATcT value (221.78 ± 0.56 kJ/mol).
+* B0266, 1,1,1,2-tetrafluoroethane: `curation_basis`, `curation_source` and `exclude_reason` record that neither the evaluation of
+  Paulechka and Kazakov (J. Chem. Eng. Data 2019, 64, 4863) nor ATcT TN 1.228 contains the species; the entry stays excluded
+  (`build/reference_curation.csv` changed accordingly).
+
+### Documentation
+
+* `docs/SOFTWARE_VERSIONS.md`: the day on which each of the ten runs was completed (from the archived notebooks and result files),
+  and the evidence in the records for the change of the RDKit release on 9 October 2026.
+* `docs/revision_R2_checks.md`: what was checked for the second round of review.
+* `.gitignore`: the folder `build/` is tracked (the Python template of the file ignored every folder of that name).
+
 ## Release 1.2 (revision of the manuscript, December 2026)
 
 ### Correction of the protocol (protocol version 1.2)

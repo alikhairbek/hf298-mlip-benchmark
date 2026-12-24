@@ -8,8 +8,8 @@ Data, protocol, raw results and analysis for
 Gas-phase ΔfH°(298.15 K) of 1567 closed-shell H/C/N/O/F molecules with the provenance of every reference value, a rigid-rotor
 harmonic-oscillator (RRHO) protocol for pretrained machine-learning potentials, the raw per-molecule records of nine potentials and GFN2-xTB,
 ωB97M-V/def2-TZVPD calculations for 521 molecules, and the scripts that regenerate every table and figure of the paper.
-**Release 1.2** (benchmark version 1.2, protocol version 1.2). See `CHANGELOG.md` for what changed since release 1.0, including the
-correction of a double counting of the zero-point energy.
+**Release 1.2.1** (benchmark version 1.2.1, protocol version 1.2). See `CHANGELOG.md` for what changed since release 1.0, including the
+correction of a double counting of the zero-point energy (release 1.2) and the audit of the converged structures (release 1.2.1).
 
 ## Layout
 
@@ -44,9 +44,11 @@ bash analysis/run_all.sh               # a few minutes; no GPU and no network ac
 | `analysis_extra.py` | values contradicted by all model lineages, flow of entries, averages of potentials, consistency of the vibrational terms |
 | `analysis_dft.py` | ωB97M-V/def2-TZVPD against UMA-m and against ATcT; full protocol with the functional |
 | `make_tables.py`, `make_figures.py`, `make_toc.py` | Tables 1–6 and S-tables (`output/tables/`), Figures 1–7 and the TOC graphic (`output/figures/`) |
+| `geometry_audit.py` | constitution and configuration of every converged structure compared with the benchmark structure (Tables S27 and S28) |
 
 Every number in the paper is written by `make_tables.py` or printed into `analysis/output/logs/`. The file names in `output/tables/`
-carry the working numbers of the script; the numbers of the Supporting Information follow the order of citation in the paper.
+carry the working numbers of the script; the numbers of the Supporting Information follow the order of citation in the paper
+(`tableS27_geometry_audit.csv` and `tableS28_geometry_flagged.csv` carry the numbers of the Supporting Information).
 
 ## Run the protocol for another potential
 
@@ -56,7 +58,7 @@ python run_thermo_protocol.py --model uma-s --input hf298_benchmark.csv --out re
 
 Models: `uma-s`, `uma-m`, `aimnet2`, `mace-off23-small`, `mace-off23-medium`, `egret-1`, `egret-1e`, `ani-1ccx`, `ani-2x`, `xtb-gfn2`, or
 `mace:<path or URL>` for any MACE checkpoint. From protocol version 1.2 on, the script writes `<model>_environment.json` (versions of all
-packages, device, settings, random seeds) next to the results. The runs of the paper (1 to 18 October 2026, Kaggle, NVIDIA Tesla T4) installed the
+packages, device, settings, random seeds) next to the results. The runs of the paper (completed between 1 and 14 October 2026, Kaggle, NVIDIA Tesla T4) installed the
 packages without fixed versions and did not print them; the versions were reconstructed from the dates of the runs and the release history
 of PyPI (`docs/SOFTWARE_VERSIONS.md`; Table S5 of the paper). The checkpoints are identified in Table S4 of the paper.
 
@@ -72,7 +74,8 @@ cross-validation, in `analysis/evaluate_models.py`.
 column, the ATcT species assigned by structure (TN 1.228; ATcT ID, state label, value, 95 % uncertainty), the value used and its kind, the
 provenance tier (A+ = ATcT, A, B, C, X) and, for the entries examined individually, the action taken with its evidence and source.
 `build/build_v12.py` rebuilds the file from `build/structures_v1.csv`, the spreadsheet of Bains et al. (Zenodo, 10.5281/zenodo.4661783; not
-redistributed here), `build/atct_tn1228_*.csv` (parsed from the ATcT page of 26 July 2026) and `build/reference_curation.csv`.
+redistributed here), `build/atct_tn1228_*.csv` (parsed from the ATcT page of 26 July 2026) and `build/reference_curation.csv`;
+`build/patch_v1_2_1.py` then applies the three documented changes of release 1.2.1.
 
 ## Citation and licence
 

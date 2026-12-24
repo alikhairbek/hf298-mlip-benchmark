@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this benchmark or code, please cite the paper and this archive."
 title: "hf298-mlip-benchmark: gas-phase enthalpies of formation with provenance, RRHO protocol and results for pretrained machine-learning potentials"
-version: "1.2"
+version: "1.2.1"
 authors:
   - family-names: Khairbek
     given-names: Ali A.
@@ -16,4 +16,4 @@ authors:
     given-names: Renjith
 repository-code: "https://github.com/alikhairbek/hf298-mlip-benchmark"
 license: MIT
-# doi: add the Zenodo DOI of release 1.2 here once it has been minted
+# doi: add the Zenodo DOI of the release here once it has been minted
