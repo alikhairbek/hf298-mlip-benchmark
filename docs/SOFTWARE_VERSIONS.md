@@ -7,7 +7,7 @@ Python 3.13.16, GPU4PySCF 1.9.3, PySCF 2.15.1, CuPy 14.2.0, ASE 3.30.0, NumPy 2.
 
 ## Runs of the potentials, October 2026 (reconstructed)
 
-The ten runs of the paper were made on Kaggle (one NVIDIA Tesla T4) between 1 and 18 October 2026. The notebook installed its packages
+The ten runs of the paper were made on Kaggle (one NVIDIA Tesla T4) and were completed between 1 and 14 October 2026. The notebook installed its packages
 with `pip install -q <package>` without version numbers, in a fresh session for every run, and did not print the installed versions.
 They are therefore **reconstructed, not recorded**: a fresh `pip install` takes the newest release that the Python Package Index offers
 on that day, so the version follows from the date of the run and the release history of the index
@@ -28,15 +28,25 @@ run. RDKit changed on 9 October 2026.
 
 What is recorded:
 
-* Dates. The result archives carry the dates of four runs: MACE-OFF23 medium 1 October, UMA-m 5 October, Egret-1e 8 October (first part)
-  and 11 October (completed), Egret-1 14 October. A note of 18 October 2026 states that all ten runs were complete. The dates of the
-  other six runs (UMA-s, AIMNet2, MACE-OFF23 small, ANI-1ccx, ANI-2x, GFN2-xTB) were not preserved; they lie in the same period.
-* Python. 3.12.13 in the notebook of 1 October, 3.13.15 in the notebooks of 5, 11 and 14 October (kernel information of the notebooks).
+* Dates. The saved notebooks and result archives give the day on which each run was completed (release 1.2.1; release 1.2 gave
+  the dates of four runs only): MACE-OFF23 medium 1 October, ANI-2x 2 October, AIMNet2, ANI-1ccx and MACE-OFF23 small 3 October,
+  UMA-s 4 October (started on 3 October), GFN2-xTB 5 October (started on 4 October), UMA-m 6 October (started on 5 October),
+  Egret-1e 8 October (first part) and 11 October (completed), Egret-1 14 October. The archived result files of the eight runs
+  completed until 6 October are identical, byte for byte, to the files in `raw_results/`; the one exception is MACE-OFF23 medium,
+  where derived thermal fields of 84 records differ (the first version of the notebook had no rule for wavenumbers below 50 cm⁻¹;
+  `analysis/postprocess_runs.py` recomputes these terms for all runs from the stored wavenumbers).
+* Python. 3.12.13 in the notebooks of 1 and 2 October, 3.13.15 in the notebooks from 3 October on (kernel information of the notebooks).
+* RDKit: evidence in the records. Every record stores the number of conformers that the conformer generator returned after pruning
+  (`n_conf_embedded`). For the molecules of the evaluation set this number is the same in the eight runs completed until 6 October.
+  It differs from it for 572 molecules in the run of Egret-1 and for 348 molecules in the run of Egret-1e; these 348 are a subset of
+  the 572 and are all among the last 708 of the 1579 records of that run (from record 872 on), and no later record of Egret-1e
+  agrees with the early runs where Egret-1 does not. This is what a change of the RDKit release between 8 and 11 October produces
+  (`analysis/geometry_audit.py`, last column of Table S27).
 * PyTorch. The output of the UMA-m session contains the message of the installer that the image carried torchvision 0.26.0+cu128, which
   requires torch 2.11.0, and that torch 2.13.0 was installed. fairchem-core 2.23.0 requires `torch~=2.13.0`, in agreement with this
   message. The other packages accept the PyTorch of the image (mace-torch: `torch>=1.12`; torchani 2.9.0: `torch>=2.0,<=2.13`;
-  aimnet 0.2.0: `torch>=2.8`), so that their sessions ran with PyTorch 2.11.0 (CUDA 12.8) where the image was that of 5 October or
-  later; the PyTorch of the image of 1 October is not known.
+  aimnet 0.2.0: `torch>=2.8`), so that their sessions ran with PyTorch 2.11.0 (CUDA 12.8) where the image was the one with
+  Python 3.13.15; the PyTorch of the image with Python 3.12.13 (runs of 1 and 2 October) is not known.
 * NumPy and pandas were those of the Kaggle image and were not recorded.
 * OPSIN (name-to-structure check, `build/audit_names_opsin.py`) is a Java command-line program; its version was not recorded.
 
